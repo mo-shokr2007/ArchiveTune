@@ -1,3 +1,8 @@
+> **غيرة (Gheera)** is a personal fork of [ArchiveTune](https://github.com/rukamori/ArchiveTune), used as a music player with an Arabic-first, dark glass look.
+>
+> Original code, design and artwork © [Rukamori](https://github.com/rukamori) and the ArchiveTune contributors. This fork stays under the GNU General Public License v3.0 (see [LICENSE](LICENSE)) and keeps every original copyright notice intact.
+> The exact source of any build is this repository at the commit recorded in that build's release notes.
+
 <div align="center">
 
   <img src="https://github.com/rukamori/ArchiveTune/blob/main/fastlane/metadata/android/en-US/images/icon.png" width="160" height="160" alt="ArchiveTune Logo" style="border-radius: 22%">
@@ -226,7 +231,7 @@ ArchiveTune supports `.arch` provider packages installed from a file, a direct U
         </a>
       </td>
       <td align="center">
-        <a href="https://apt.izzysoft.de/fdroid/index/apk/moe.rukamori.archivetune">
+        <a href="https://apt.izzysoft.de/fdroid/index/apk/com.moshokr.gheera">
           <img src="https://raw.githubusercontent.com/rukamori/ArchiveTune/757d5932832e1da27ced56de98c5ad1275cf0db1/assets/IzzyOnDroidButtonBorder.svg" height="50" alt="Get ArchiveTune on IzzyOnDroid">
         </a>
       </td>

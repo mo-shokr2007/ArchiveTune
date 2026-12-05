@@ -675,7 +675,7 @@ inside the attested app.
      "format": "android-key-attestation",
      "version": 1,
      "moduleId": "org.example.my-provider",
-     "packageName": "moe.rukamori.archivetune",
+     "packageName": "com.moshokr.gheera",
      "keyId": "base64url(SHA-256(leaf SubjectPublicKeyInfo DER))",
      "certificateChain": ["base64 DER leaf", "...", "base64 DER root"]
    }
@@ -748,9 +748,9 @@ handles chain validation, revocation, and expiry edge cases. At registration, re
 3. `attestationSecurityLevel` is `TrustedEnvironment` or `StrongBox`.
 4. `attestationChallenge` equals the derived challenge for a nonce you issued,
    that has not expired and has not been used before. Consume the nonce.
-5. `attestationApplicationId` contains package `moe.rukamori.archivetune` and the
+5. `attestationApplicationId` contains package `com.moshokr.gheera` and the
    SHA-256 digest of the official ArchiveTune release signing certificate you
-   accept. Debug builds use `moe.rukamori.archivetune.debug` and a debug key. Do
+   accept. Debug builds use `com.moshokr.gheera.debug` and a debug key. Do
    not accept them in production.
 6. Optionally, the root of trust reports a locked bootloader and `Verified` boot state, and the patch level meets your minimum.
 

@@ -226,7 +226,7 @@ ArchiveTune は、ファイル・直接URL・カタログからインストー�
         </a>
       </td>
       <td align="center">
-        <a href="https://apt.izzysoft.de/fdroid/index/apk/moe.rukamori.archivetune">
+        <a href="https://apt.izzysoft.de/fdroid/index/apk/com.moshokr.gheera">
           <img src="https://raw.githubusercontent.com/rukamori/ArchiveTune/757d5932832e1da27ced56de98c5ad1275cf0db1/assets/IzzyOnDroidButtonBorder.svg" height="50" alt="IzzyOnDroid で ArchiveTune を入手">
         </a>
       </td>

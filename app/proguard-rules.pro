@@ -105,11 +105,11 @@
 
 ## Queue Persistence Rules
 # Keep queue-related classes to prevent serialization issues in release builds
--keep class moe.rukamori.archivetune.models.PersistQueue { *; }
--keep class moe.rukamori.archivetune.models.PersistPlayerState { *; }
--keep class moe.rukamori.archivetune.models.QueueData { *; }
--keep class moe.rukamori.archivetune.models.QueueType { *; }
--keep class moe.rukamori.archivetune.playback.queues.** { *; }
+-keep class com.moshokr.gheera.models.PersistQueue { *; }
+-keep class com.moshokr.gheera.models.PersistPlayerState { *; }
+-keep class com.moshokr.gheera.models.QueueData { *; }
+-keep class com.moshokr.gheera.models.QueueType { *; }
+-keep class com.moshokr.gheera.playback.queues.** { *; }
 
 # Keep serialization methods for queue persistence
 -keepclassmembers class * implements java.io.Serializable {
