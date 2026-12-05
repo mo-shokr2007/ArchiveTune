@@ -175,12 +175,12 @@ fun AppearanceSettings(navController: NavController) {
     val (darkMode, onDarkModeChange) =
         rememberEnumPreference(
             DarkModeKey,
-            defaultValue = DarkMode.AUTO,
+            defaultValue = DarkMode.ON,
         )
     val (playerDesignStyle, onPlayerDesignStyleChange) =
         rememberEnumPreference(
             PlayerDesignStyleKey,
-            defaultValue = PlayerDesignStyle.V4,
+            defaultValue = PlayerDesignStyle.V11,
         )
     val (showPlayerVolumeBar, onShowPlayerVolumeBarChange) =
         rememberPreference(
@@ -200,7 +200,7 @@ fun AppearanceSettings(navController: NavController) {
     val (playerBackground, onPlayerBackgroundChange) =
         rememberEnumPreference(
             PlayerBackgroundStyleKey,
-            defaultValue = PlayerBackgroundStyle.DEFAULT,
+            defaultValue = PlayerBackgroundStyle.BLUR,
         )
     val (configuredLyricsBackground, onLyricsBackgroundChange) =
         rememberEnumPreference(
@@ -210,18 +210,18 @@ fun AppearanceSettings(navController: NavController) {
     val (miniPlayerBackground, onMiniPlayerBackgroundChange) =
         rememberEnumPreference(
             MiniPlayerBackgroundStyleKey,
-            defaultValue = MiniPlayerBackgroundStyle.THEME,
+            defaultValue = MiniPlayerBackgroundStyle.GLASS,
         )
     val (pureBlack, onPureBlackChange) = rememberPreference(PureBlackKey, defaultValue = false)
     val (navigationBarBackground, onNavigationBarBackgroundChange) =
         rememberEnumPreference(
             NavigationBarBackgroundStyleKey,
-            defaultValue = NavigationBarBackgroundStyle.THEME,
+            defaultValue = NavigationBarBackgroundStyle.GLASS,
         )
     val (navigationBarMode, onNavigationBarModeChange) =
         rememberEnumPreference(
             NavigationBarModeKey,
-            defaultValue = NavigationBarMode.CONNECTED,
+            defaultValue = NavigationBarMode.STANDALONE,
         )
     val onMiniPlayerBackgroundSelected = remember(glassConfirmationViewModel, onMiniPlayerBackgroundChange) {
         { style: MiniPlayerBackgroundStyle ->

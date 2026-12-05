@@ -241,7 +241,7 @@ internal fun QueueFooter(
     val repeatMode by playerConnection.repeatMode.collectAsStateWithLifecycle()
     val sleepTimerEnabled = chrome.sleepTimerEnabled
     val sleepTimerTimeLeft = chrome.sleepTimerTimeLeft
-    val playerDesignStyle by rememberEnumPreference(key = PlayerDesignStyleKey, defaultValue = PlayerDesignStyle.V4)
+    val playerDesignStyle by rememberEnumPreference(key = PlayerDesignStyleKey, defaultValue = PlayerDesignStyle.V11)
     val (showCodecOnPlayer) = rememberPreference(ShowCodecOnPlayerKey, false)
 
     Box(

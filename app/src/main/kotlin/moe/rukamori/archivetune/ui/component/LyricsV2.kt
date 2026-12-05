@@ -234,7 +234,7 @@ fun LyricsV2(
     val fillTransitionWidth = preferences?.v2FillTransitionWidthDp ?: 8f
     val lrcBounceEnabled = preferences?.v2LrcBounceEnabled ?: true
     val lyricsFontFamily = rememberArchiveTuneLyricsFontFamily()
-    val playerBackground by rememberEnumPreference(PlayerBackgroundStyleKey, PlayerBackgroundStyle.DEFAULT)
+    val playerBackground by rememberEnumPreference(PlayerBackgroundStyleKey, PlayerBackgroundStyle.BLUR)
 
     // ── Text colour derived from background style ──
     val textColor =

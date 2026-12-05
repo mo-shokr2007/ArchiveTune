@@ -783,7 +783,7 @@ class MainActivity : ComponentActivity() {
 
             val enableDynamicTheme by rememberPreference(DynamicThemeKey, defaultValue = true)
             val customThemeColorValue by rememberPreference(CustomThemeColorKey, defaultValue = "default")
-            val darkTheme by rememberEnumPreference(DarkModeKey, defaultValue = DarkMode.AUTO)
+            val darkTheme by rememberEnumPreference(DarkModeKey, defaultValue = DarkMode.ON)
             val defaultDisableAnimations = remember(this@MainActivity) { applicationContext.isLowRamDevice() }
             val disableAnimations by rememberPreference(
                 DisableAnimationsKey,
@@ -993,11 +993,11 @@ class MainActivity : ComponentActivity() {
                     val floatingBarsHazeState = rememberHazeState()
                     val navigationBarBackgroundStyle by rememberEnumPreference(
                         key = NavigationBarBackgroundStyleKey,
-                        defaultValue = NavigationBarBackgroundStyle.THEME,
+                        defaultValue = NavigationBarBackgroundStyle.GLASS,
                     )
                     val navigationBarMode by rememberEnumPreference(
                         key = NavigationBarModeKey,
-                        defaultValue = NavigationBarMode.CONNECTED,
+                        defaultValue = NavigationBarMode.STANDALONE,
                     )
                     val menuLifecycleOwner = LocalLifecycleOwner.current
                     LaunchedEffect(mainMenuViewModel, navController, menuLifecycleOwner) {
@@ -1180,11 +1180,11 @@ class MainActivity : ComponentActivity() {
 
                     val playerBackground by rememberEnumPreference(
                         key = PlayerBackgroundStyleKey,
-                        defaultValue = PlayerBackgroundStyle.DEFAULT,
+                        defaultValue = PlayerBackgroundStyle.BLUR,
                     )
                     val playerDesignStyle by rememberEnumPreference(
                         key = PlayerDesignStyleKey,
-                        defaultValue = PlayerDesignStyle.V4,
+                        defaultValue = PlayerDesignStyle.V11,
                     )
 
                     val aodModeEnabled by remember(playerConnection) {
