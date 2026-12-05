@@ -10,10 +10,10 @@ package com.moshokr.gheera.models
 import androidx.compose.runtime.Immutable
 import com.moshokr.gheera.db.entities.Song
 import com.moshokr.gheera.db.entities.SongEntity
-import com.moshokr.gheera.innertube.models.SongItem
-import com.moshokr.gheera.innertube.models.EpisodeItem
-import com.moshokr.gheera.innertube.models.WatchEndpoint.WatchEndpointMusicSupportedConfigs.WatchEndpointMusicConfig.Companion.MUSIC_VIDEO_TYPE_OMV
-import com.moshokr.gheera.innertube.models.WatchEndpoint.WatchEndpointMusicSupportedConfigs.WatchEndpointMusicConfig.Companion.MUSIC_VIDEO_TYPE_UGC
+import moe.rukamori.archivetune.innertube.models.SongItem
+import moe.rukamori.archivetune.innertube.models.EpisodeItem
+import moe.rukamori.archivetune.innertube.models.WatchEndpoint.WatchEndpointMusicSupportedConfigs.WatchEndpointMusicConfig.Companion.MUSIC_VIDEO_TYPE_OMV
+import moe.rukamori.archivetune.innertube.models.WatchEndpoint.WatchEndpointMusicSupportedConfigs.WatchEndpointMusicConfig.Companion.MUSIC_VIDEO_TYPE_UGC
 import com.moshokr.gheera.ui.utils.YtimgResizePolicy
 import com.moshokr.gheera.ui.utils.resize
 import com.moshokr.gheera.utils.isLocalMediaId

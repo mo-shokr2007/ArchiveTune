@@ -146,7 +146,7 @@ import com.moshokr.gheera.db.entities.Song
 import com.moshokr.gheera.db.entities.SongWithStats
 import com.moshokr.gheera.extensions.toMediaItem
 import com.moshokr.gheera.extensions.togglePlayPause
-import com.moshokr.gheera.innertube.models.WatchEndpoint
+import moe.rukamori.archivetune.innertube.models.WatchEndpoint
 import com.moshokr.gheera.models.MediaMetadata
 import com.moshokr.gheera.models.toMediaMetadata
 import com.moshokr.gheera.playback.queues.ListQueue

@@ -77,7 +77,7 @@ import com.moshokr.gheera.extensions.filterExplicitAlbums
 import com.moshokr.gheera.extensions.filterVideo
 import com.moshokr.gheera.extensions.reversed
 import com.moshokr.gheera.extensions.toEnum
-import com.moshokr.gheera.innertube.YouTube
+import moe.rukamori.archivetune.innertube.YouTube
 import com.moshokr.gheera.library.LibrarySyncFailure
 import com.moshokr.gheera.library.LibrarySyncTarget
 import com.moshokr.gheera.library.LibraryTopMix

@@ -95,8 +95,8 @@ import com.moshokr.gheera.db.entities.PlaylistSongMap
 import com.moshokr.gheera.extensions.metadata
 import com.moshokr.gheera.extensions.toMediaItem
 import com.moshokr.gheera.extensions.togglePlayPause
-import com.moshokr.gheera.innertube.models.SongItem
-import com.moshokr.gheera.innertube.models.WatchEndpoint
+import moe.rukamori.archivetune.innertube.models.SongItem
+import moe.rukamori.archivetune.innertube.models.WatchEndpoint
 import com.moshokr.gheera.models.toMediaMetadata
 import com.moshokr.gheera.playback.queues.YouTubeQueue
 import com.moshokr.gheera.ui.component.DraggableScrollbar

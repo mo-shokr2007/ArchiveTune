@@ -9,7 +9,7 @@ package com.moshokr.gheera.lyrics
 
 import android.content.Context
 import com.moshokr.gheera.constants.EnableLrcLibKey
-import com.moshokr.gheera.lrclib.LrcLib
+import moe.rukamori.archivetune.lrclib.LrcLib
 import com.moshokr.gheera.utils.dataStore
 import com.moshokr.gheera.utils.get
 

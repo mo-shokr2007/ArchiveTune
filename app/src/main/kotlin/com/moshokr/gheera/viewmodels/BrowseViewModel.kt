@@ -25,11 +25,11 @@ import com.moshokr.gheera.browse.BrowseEvent
 import com.moshokr.gheera.browse.BrowseScreenState
 import com.moshokr.gheera.browse.LoadBrowseContinuationUseCase
 import com.moshokr.gheera.browse.LoadBrowseUseCase
-import com.moshokr.gheera.innertube.models.AlbumItem
-import com.moshokr.gheera.innertube.models.ArtistItem
-import com.moshokr.gheera.innertube.models.EpisodeItem
-import com.moshokr.gheera.innertube.models.PlaylistItem
-import com.moshokr.gheera.innertube.models.PodcastItem
+import moe.rukamori.archivetune.innertube.models.AlbumItem
+import moe.rukamori.archivetune.innertube.models.ArtistItem
+import moe.rukamori.archivetune.innertube.models.EpisodeItem
+import moe.rukamori.archivetune.innertube.models.PlaylistItem
+import moe.rukamori.archivetune.innertube.models.PodcastItem
 import com.moshokr.gheera.utils.reportException
 import javax.inject.Inject
 

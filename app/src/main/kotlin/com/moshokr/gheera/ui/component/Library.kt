@@ -26,8 +26,8 @@ import com.moshokr.gheera.R
 import com.moshokr.gheera.db.entities.Album
 import com.moshokr.gheera.db.entities.Artist
 import com.moshokr.gheera.db.entities.Playlist
-import com.moshokr.gheera.innertube.models.PlaylistItem
-import com.moshokr.gheera.innertube.models.WatchEndpoint
+import moe.rukamori.archivetune.innertube.models.PlaylistItem
+import moe.rukamori.archivetune.innertube.models.WatchEndpoint
 import com.moshokr.gheera.ui.menu.AlbumMenu
 import com.moshokr.gheera.ui.menu.ArtistMenu
 import com.moshokr.gheera.ui.menu.PlaylistMenu

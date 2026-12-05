@@ -9,7 +9,7 @@ package com.moshokr.gheera.lyrics
 
 import android.content.Context
 import com.moshokr.gheera.constants.EnableSimpMusicLyricsKey
-import com.moshokr.gheera.simpmusic.SimpMusicLyrics
+import moe.rukamori.archivetune.simpmusic.SimpMusicLyrics
 import com.moshokr.gheera.utils.dataStore
 import com.moshokr.gheera.utils.get
 

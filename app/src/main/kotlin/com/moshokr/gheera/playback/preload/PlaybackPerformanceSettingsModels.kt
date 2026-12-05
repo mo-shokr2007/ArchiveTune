@@ -8,7 +8,7 @@
 package com.moshokr.gheera.playback.preload
 
 import com.moshokr.gheera.constants.AudioQuality
-import com.moshokr.gheera.innertube.PlaybackAuthState
+import moe.rukamori.archivetune.innertube.PlaybackAuthState
 
 data class PlaybackPerformanceSettings(
     val lowDataModeEnabled: Boolean,

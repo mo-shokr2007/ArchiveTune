@@ -7,7 +7,7 @@
 
 package com.moshokr.gheera.extensions
 
-import com.moshokr.gheera.innertube.models.WatchEndpoint
+import moe.rukamori.archivetune.innertube.models.WatchEndpoint
 import com.moshokr.gheera.models.MediaMetadata
 import com.moshokr.gheera.models.PersistQueue
 import com.moshokr.gheera.models.QueueData

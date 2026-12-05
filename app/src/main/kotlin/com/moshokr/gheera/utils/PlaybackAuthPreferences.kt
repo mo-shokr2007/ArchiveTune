@@ -23,8 +23,8 @@ import com.moshokr.gheera.constants.PoTokenKey
 import com.moshokr.gheera.constants.PoTokenPlayerKey
 import com.moshokr.gheera.constants.PoTokenSourceUrlKey
 import com.moshokr.gheera.constants.VisitorDataKey
-import com.moshokr.gheera.innertube.PlaybackAuthState
-import com.moshokr.gheera.innertube.YouTube
+import moe.rukamori.archivetune.innertube.PlaybackAuthState
+import moe.rukamori.archivetune.innertube.YouTube
 
 fun Preferences.toPlaybackAuthState(): PlaybackAuthState {
     val legacyPoToken =

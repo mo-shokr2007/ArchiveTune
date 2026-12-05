@@ -24,7 +24,7 @@ import com.moshokr.gheera.browse.GenreSourceState
 import com.moshokr.gheera.browse.GenreTab
 import com.moshokr.gheera.browse.LoadGenreDiscoveryUseCase
 import com.moshokr.gheera.browse.genreKey
-import com.moshokr.gheera.innertube.models.BrowseEndpoint
+import moe.rukamori.archivetune.innertube.models.BrowseEndpoint
 import com.moshokr.gheera.utils.reportException
 import javax.inject.Inject
 

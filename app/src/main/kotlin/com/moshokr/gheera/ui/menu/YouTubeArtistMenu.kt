@@ -24,7 +24,7 @@ import com.moshokr.gheera.LocalPlayerConnection
 import com.moshokr.gheera.R
 import com.moshokr.gheera.constants.SpeedDialSongIdsKey
 import com.moshokr.gheera.db.entities.ArtistEntity
-import com.moshokr.gheera.innertube.models.ArtistItem
+import moe.rukamori.archivetune.innertube.models.ArtistItem
 import com.moshokr.gheera.playback.queues.YouTubeQueue
 import com.moshokr.gheera.ui.component.MenuAction
 import com.moshokr.gheera.ui.component.MenuArtworkStyle

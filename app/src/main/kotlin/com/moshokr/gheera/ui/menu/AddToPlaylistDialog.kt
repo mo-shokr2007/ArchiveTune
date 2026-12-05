@@ -91,8 +91,8 @@ import com.moshokr.gheera.LocalDatabase
 import com.moshokr.gheera.R
 import com.moshokr.gheera.constants.InnerTubeCookieKey
 import com.moshokr.gheera.db.entities.Playlist
-import com.moshokr.gheera.innertube.YouTube
-import com.moshokr.gheera.innertube.utils.hasYouTubeLoginCookie
+import moe.rukamori.archivetune.innertube.YouTube
+import moe.rukamori.archivetune.innertube.utils.hasYouTubeLoginCookie
 import com.moshokr.gheera.ui.component.CreatePlaylistDialog
 import com.moshokr.gheera.utils.rememberPreference
 import java.time.LocalDateTime

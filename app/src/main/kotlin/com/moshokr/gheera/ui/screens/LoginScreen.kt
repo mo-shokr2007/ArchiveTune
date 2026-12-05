@@ -39,7 +39,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavController
 import com.moshokr.gheera.LocalPlayerAwareWindowInsets
 import com.moshokr.gheera.R
-import com.moshokr.gheera.innertube.utils.hasCompleteYouTubeLoginCookies
+import moe.rukamori.archivetune.innertube.utils.hasCompleteYouTubeLoginCookies
 import com.moshokr.gheera.ui.component.IconButton
 import com.moshokr.gheera.ui.utils.backToMain
 import com.moshokr.gheera.utils.resetAuthWebViewSession

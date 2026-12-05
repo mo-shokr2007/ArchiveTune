@@ -30,11 +30,11 @@ import kotlinx.coroutines.sync.withPermit
 import com.moshokr.gheera.constants.HideVideoKey
 import com.moshokr.gheera.db.MusicDatabase
 import com.moshokr.gheera.extensions.filterBlockedArtists
-import com.moshokr.gheera.innertube.YouTube
-import com.moshokr.gheera.innertube.models.PlaylistItem
-import com.moshokr.gheera.innertube.models.SongItem
-import com.moshokr.gheera.innertube.models.distinctByPlaylistEntry
-import com.moshokr.gheera.innertube.models.filterVideo
+import moe.rukamori.archivetune.innertube.YouTube
+import moe.rukamori.archivetune.innertube.models.PlaylistItem
+import moe.rukamori.archivetune.innertube.models.SongItem
+import moe.rukamori.archivetune.innertube.models.distinctByPlaylistEntry
+import moe.rukamori.archivetune.innertube.models.filterVideo
 import com.moshokr.gheera.utils.dataStore
 import com.moshokr.gheera.utils.get
 import com.moshokr.gheera.utils.reportException

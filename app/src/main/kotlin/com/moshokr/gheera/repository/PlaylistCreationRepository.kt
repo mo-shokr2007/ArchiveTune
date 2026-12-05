@@ -17,8 +17,8 @@ import com.moshokr.gheera.constants.YtmSyncKey
 import com.moshokr.gheera.db.MusicDatabase
 import com.moshokr.gheera.db.entities.PlaylistEntity
 import com.moshokr.gheera.extensions.isInternetConnected
-import com.moshokr.gheera.innertube.YouTube
-import com.moshokr.gheera.innertube.utils.hasYouTubeLoginCookie
+import moe.rukamori.archivetune.innertube.YouTube
+import moe.rukamori.archivetune.innertube.utils.hasYouTubeLoginCookie
 import com.moshokr.gheera.utils.dataStore
 import java.time.LocalDateTime
 import javax.inject.Inject

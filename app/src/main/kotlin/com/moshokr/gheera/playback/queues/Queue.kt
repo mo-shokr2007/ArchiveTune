@@ -11,7 +11,7 @@ import androidx.media3.common.MediaItem
 import com.moshokr.gheera.extensions.ExtraIsMusicVideo
 import com.moshokr.gheera.extensions.metadata
 import com.moshokr.gheera.models.MediaMetadata
-import com.moshokr.gheera.innertube.pages.QueueChip
+import moe.rukamori.archivetune.innertube.pages.QueueChip
 
 interface Queue {
     val preloadItem: MediaMetadata?

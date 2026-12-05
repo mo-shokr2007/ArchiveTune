@@ -62,8 +62,8 @@ import com.moshokr.gheera.constants.ListThumbnailSize
 import com.moshokr.gheera.constants.SpeedDialSongIdsKey
 import com.moshokr.gheera.db.entities.Song
 import com.moshokr.gheera.extensions.toMediaItem
-import com.moshokr.gheera.innertube.YouTube
-import com.moshokr.gheera.innertube.models.AlbumItem
+import moe.rukamori.archivetune.innertube.YouTube
+import moe.rukamori.archivetune.innertube.models.AlbumItem
 import com.moshokr.gheera.playback.ExoDownloadService
 import com.moshokr.gheera.playback.queues.YouTubeAlbumRadio
 import com.moshokr.gheera.ui.component.ListDialog

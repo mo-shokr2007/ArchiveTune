@@ -30,7 +30,7 @@ import com.moshokr.gheera.canvas.CanvasSource
 import com.moshokr.gheera.canvas.CanvasNetworkAccess
 import com.moshokr.gheera.canvas.models.matchesSongIdentity
 import com.moshokr.gheera.canvas.models.CanvasArtwork
-import com.moshokr.gheera.innertube.YouTube
+import moe.rukamori.archivetune.innertube.YouTube
 import com.moshokr.gheera.storage.StorageFolderKind
 import com.moshokr.gheera.storage.StorageLocationRepository
 import com.moshokr.gheera.utils.StreamClientUtils

@@ -18,13 +18,13 @@ import kotlinx.coroutines.withContext
 import com.moshokr.gheera.db.MusicDatabase
 import com.moshokr.gheera.db.entities.Artist
 import com.moshokr.gheera.db.entities.Song
-import com.moshokr.gheera.innertube.YouTube
-import com.moshokr.gheera.innertube.models.AlbumItem
-import com.moshokr.gheera.innertube.models.ArtistItem
-import com.moshokr.gheera.innertube.models.SongItem
-import com.moshokr.gheera.innertube.models.WatchEndpoint
-import com.moshokr.gheera.innertube.pages.ChartsPage
-import com.moshokr.gheera.innertube.pages.MoodAndGenres
+import moe.rukamori.archivetune.innertube.YouTube
+import moe.rukamori.archivetune.innertube.models.AlbumItem
+import moe.rukamori.archivetune.innertube.models.ArtistItem
+import moe.rukamori.archivetune.innertube.models.SongItem
+import moe.rukamori.archivetune.innertube.models.WatchEndpoint
+import moe.rukamori.archivetune.innertube.pages.ChartsPage
+import moe.rukamori.archivetune.innertube.pages.MoodAndGenres
 import javax.inject.Inject
 import javax.inject.Singleton
 

@@ -11,7 +11,7 @@ import android.content.Context
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import com.moshokr.gheera.constants.EnableLrcRedLyricsKey
-import com.moshokr.gheera.lrcred.LrcRed
+import moe.rukamori.archivetune.lrcred.LrcRed
 import com.moshokr.gheera.utils.dataStore
 import com.moshokr.gheera.utils.get
 import java.io.IOException

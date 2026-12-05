@@ -26,8 +26,8 @@ import com.moshokr.gheera.constants.AiRequestParametersKey
 import com.moshokr.gheera.constants.AiSelectedModelKey
 import com.moshokr.gheera.db.entities.Song
 import com.moshokr.gheera.extensions.toEnum
-import com.moshokr.gheera.innertube.YouTube
-import com.moshokr.gheera.innertube.models.SongItem
+import moe.rukamori.archivetune.innertube.YouTube
+import moe.rukamori.archivetune.innertube.models.SongItem
 import com.moshokr.gheera.models.MediaMetadata
 import com.moshokr.gheera.models.toMediaMetadata
 import com.moshokr.gheera.repository.LibraryTopMixRepository
@@ -336,7 +336,7 @@ private fun String.matchesComparableTitle(other: String): Boolean {
         (self == target || (self.length > 3 && target.contains(self)) || (target.length > 3 && self.contains(target)))
 }
 
-private fun List<com.moshokr.gheera.innertube.models.Artist>.matchesAnyLocalArtist(song: Song): Boolean {
+private fun List<moe.rukamori.archivetune.innertube.models.Artist>.matchesAnyLocalArtist(song: Song): Boolean {
     val remoteArtists = map { it.name.normalizedForMixMatch() }.filter { it.isNotBlank() }
     val localArtists = song.artists.map { it.name.normalizedForMixMatch() }.filter { it.isNotBlank() }
     if (remoteArtists.isEmpty() || localArtists.isEmpty()) return false

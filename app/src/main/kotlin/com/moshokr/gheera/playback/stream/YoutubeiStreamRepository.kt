@@ -12,10 +12,10 @@ import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.suspendCancellableCoroutine
 import com.moshokr.gheera.constants.AudioQuality
-import com.moshokr.gheera.innertube.NetworkGatekeeper
-import com.moshokr.gheera.innertube.PlaybackAuthState
-import com.moshokr.gheera.innertube.YouTube
-import com.moshokr.gheera.innertube.utils.hasCompleteYouTubeLoginCookies
+import moe.rukamori.archivetune.innertube.NetworkGatekeeper
+import moe.rukamori.archivetune.innertube.PlaybackAuthState
+import moe.rukamori.archivetune.innertube.YouTube
+import moe.rukamori.archivetune.innertube.utils.hasCompleteYouTubeLoginCookies
 import com.moshokr.gheera.morideobfuscator.youtubei.YoutubeiAudioQuality
 import com.moshokr.gheera.morideobfuscator.youtubei.YoutubeiException
 import com.moshokr.gheera.morideobfuscator.youtubei.YoutubeiFailureKind

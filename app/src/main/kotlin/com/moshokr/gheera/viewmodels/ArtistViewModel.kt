@@ -46,10 +46,10 @@ import com.moshokr.gheera.extensions.filterBlockedArtists
 import com.moshokr.gheera.extensions.filterExplicit
 import com.moshokr.gheera.extensions.filterExplicitAlbums
 import com.moshokr.gheera.extensions.filterVideo
-import com.moshokr.gheera.innertube.YouTube
-import com.moshokr.gheera.innertube.models.filterExplicit
-import com.moshokr.gheera.innertube.models.filterVideo
-import com.moshokr.gheera.innertube.pages.ArtistPage
+import moe.rukamori.archivetune.innertube.YouTube
+import moe.rukamori.archivetune.innertube.models.filterExplicit
+import moe.rukamori.archivetune.innertube.models.filterVideo
+import moe.rukamori.archivetune.innertube.pages.ArtistPage
 import com.moshokr.gheera.utils.dataStore
 import com.moshokr.gheera.utils.get
 import com.moshokr.gheera.utils.reportException

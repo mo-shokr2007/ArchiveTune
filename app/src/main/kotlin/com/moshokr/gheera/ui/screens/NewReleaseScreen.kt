@@ -83,7 +83,7 @@ import com.moshokr.gheera.LocalPlayerAwareWindowInsets
 import com.moshokr.gheera.LocalPlayerConnection
 import com.moshokr.gheera.R
 import com.moshokr.gheera.constants.GridThumbnailHeight
-import com.moshokr.gheera.innertube.models.AlbumItem
+import moe.rukamori.archivetune.innertube.models.AlbumItem
 import com.moshokr.gheera.ui.component.IconButton
 import com.moshokr.gheera.ui.component.LocalMenuState
 import com.moshokr.gheera.ui.component.YouTubeGridItem

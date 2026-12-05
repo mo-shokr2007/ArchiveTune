@@ -16,7 +16,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
-import com.moshokr.gheera.innertube.models.BrowseEndpoint
+import moe.rukamori.archivetune.innertube.models.BrowseEndpoint
 import com.moshokr.gheera.repository.MoodAndGenresArtworkRepository
 import com.moshokr.gheera.repository.moodAndGenresArtworkKey
 import com.moshokr.gheera.utils.reportException

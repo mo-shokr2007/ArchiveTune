@@ -9,7 +9,7 @@ package com.moshokr.gheera.ui.utils
 
 import android.net.Uri
 import androidx.navigation.NavController
-import com.moshokr.gheera.innertube.models.PODCAST_SHOW_BROWSE_PREFIX
+import moe.rukamori.archivetune.innertube.models.PODCAST_SHOW_BROWSE_PREFIX
 import com.moshokr.gheera.ui.screens.Screens
 
 internal fun NavController.navigateToArtist(artistId: String?) {

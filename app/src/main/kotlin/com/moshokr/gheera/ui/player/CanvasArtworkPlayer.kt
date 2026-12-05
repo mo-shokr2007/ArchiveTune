@@ -45,7 +45,7 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.isActive
 import com.moshokr.gheera.canvas.CanvasSource
 import com.moshokr.gheera.canvas.CanvasNetworkAccess
-import com.moshokr.gheera.innertube.YouTube
+import moe.rukamori.archivetune.innertube.YouTube
 import com.moshokr.gheera.utils.StreamClientUtils
 import okhttp3.OkHttpClient
 import timber.log.Timber

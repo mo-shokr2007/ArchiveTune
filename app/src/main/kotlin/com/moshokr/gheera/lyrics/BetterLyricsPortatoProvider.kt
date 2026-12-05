@@ -8,7 +8,7 @@
 package com.moshokr.gheera.lyrics
 
 import android.content.Context
-import com.moshokr.gheera.betterlyrics.BetterLyrics
+import moe.rukamori.archivetune.betterlyrics.BetterLyrics
 import com.moshokr.gheera.constants.EnableBetterLyricsPortatoKey
 import com.moshokr.gheera.utils.dataStore
 import com.moshokr.gheera.utils.get

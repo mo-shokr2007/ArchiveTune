@@ -54,7 +54,7 @@ import kotlinx.coroutines.launch
 import com.moshokr.gheera.LocalPlayerAwareWindowInsets
 import com.moshokr.gheera.R
 import com.moshokr.gheera.constants.*
-import com.moshokr.gheera.innertube.YouTube
+import moe.rukamori.archivetune.innertube.YouTube
 import com.moshokr.gheera.ui.component.*
 import com.moshokr.gheera.ui.utils.backToMain
 import com.moshokr.gheera.utils.ProxyUtils

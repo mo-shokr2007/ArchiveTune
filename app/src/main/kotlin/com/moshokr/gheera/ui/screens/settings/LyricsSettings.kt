@@ -92,9 +92,9 @@ import com.moshokr.gheera.constants.LyricsTextSizeKey
 import com.moshokr.gheera.constants.PaxsenixApiKeyKey
 import com.moshokr.gheera.constants.PreferredLyricsProvider
 import com.moshokr.gheera.constants.deserializeLyricsProviderOrder
-import com.moshokr.gheera.paxsenix.PaxsenixLyrics
-import com.moshokr.gheera.paxsenix.models.PaxsenixStats
-import com.moshokr.gheera.paxsenix.models.ProviderStats
+import moe.rukamori.archivetune.paxsenix.PaxsenixLyrics
+import moe.rukamori.archivetune.paxsenix.models.PaxsenixStats
+import moe.rukamori.archivetune.paxsenix.models.ProviderStats
 import com.moshokr.gheera.ui.component.ActionPromptDialog
 import com.moshokr.gheera.ui.component.DefaultDialog
 import com.moshokr.gheera.ui.component.EnumListPreference

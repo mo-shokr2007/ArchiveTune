@@ -10,9 +10,9 @@ package com.moshokr.gheera.browse
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import com.moshokr.gheera.innertube.YouTube
-import com.moshokr.gheera.innertube.models.PODCAST_LIBRARY_BROWSE_ID
-import com.moshokr.gheera.innertube.models.YTItem
+import moe.rukamori.archivetune.innertube.YouTube
+import moe.rukamori.archivetune.innertube.models.PODCAST_LIBRARY_BROWSE_ID
+import moe.rukamori.archivetune.innertube.models.YTItem
 import javax.inject.Inject
 import javax.inject.Singleton
 

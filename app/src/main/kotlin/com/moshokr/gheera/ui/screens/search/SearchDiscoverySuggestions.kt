@@ -81,10 +81,10 @@ import com.moshokr.gheera.LocalPlayerConnection
 import com.moshokr.gheera.R
 import com.moshokr.gheera.extensions.toMediaItem
 import com.moshokr.gheera.extensions.togglePlayPause
-import com.moshokr.gheera.innertube.models.AlbumItem
-import com.moshokr.gheera.innertube.models.ArtistItem
-import com.moshokr.gheera.innertube.models.SongItem
-import com.moshokr.gheera.innertube.models.WatchEndpoint
+import moe.rukamori.archivetune.innertube.models.AlbumItem
+import moe.rukamori.archivetune.innertube.models.ArtistItem
+import moe.rukamori.archivetune.innertube.models.SongItem
+import moe.rukamori.archivetune.innertube.models.WatchEndpoint
 import com.moshokr.gheera.models.toMediaMetadata
 import com.moshokr.gheera.playback.queues.ListQueue
 import com.moshokr.gheera.playback.queues.YouTubeQueue

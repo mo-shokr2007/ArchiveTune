@@ -71,7 +71,7 @@ import com.moshokr.gheera.home.HomeEvent
 import com.moshokr.gheera.home.HomeScreenState
 import com.moshokr.gheera.home.HomeUiState
 import com.moshokr.gheera.home.hasVisibleContent
-import com.moshokr.gheera.innertube.pages.HomePage
+import moe.rukamori.archivetune.innertube.pages.HomePage
 import com.moshokr.gheera.models.MediaMetadata
 import com.moshokr.gheera.extensions.toMediaItem
 import com.moshokr.gheera.playback.PlayerConnection

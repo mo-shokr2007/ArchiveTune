@@ -18,7 +18,7 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
 import com.moshokr.gheera.R
-import com.moshokr.gheera.innertube.models.BrowseEndpoint
+import moe.rukamori.archivetune.innertube.models.BrowseEndpoint
 import com.moshokr.gheera.repository.MoodAndGenresArtworkRepository
 import com.moshokr.gheera.search.LoadSearchDiscoveryUseCase
 import com.moshokr.gheera.search.SearchDiscoveryUiModel

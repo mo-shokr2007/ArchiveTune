@@ -9,7 +9,7 @@ package com.moshokr.gheera.lyrics
 
 import android.content.Context
 import com.moshokr.gheera.constants.EnableKugouKey
-import com.moshokr.gheera.kugou.KuGou
+import moe.rukamori.archivetune.kugou.KuGou
 import com.moshokr.gheera.utils.dataStore
 import com.moshokr.gheera.utils.get
 

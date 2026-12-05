@@ -9,7 +9,7 @@ package com.moshokr.gheera.utils
 
 import android.content.Context
 import com.moshokr.gheera.db.entities.Song
-import com.moshokr.gheera.innertube.YouTube
+import moe.rukamori.archivetune.innertube.YouTube
 import com.moshokr.gheera.ui.utils.getMusicVideoYTThumbnail
 import timber.log.Timber
 

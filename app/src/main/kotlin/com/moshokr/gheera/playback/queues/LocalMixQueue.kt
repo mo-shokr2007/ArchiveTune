@@ -13,8 +13,8 @@ import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.withContext
 import com.moshokr.gheera.db.MusicDatabase
 import com.moshokr.gheera.extensions.toMediaItem
-import com.moshokr.gheera.innertube.YouTube
-import com.moshokr.gheera.innertube.models.WatchEndpoint
+import moe.rukamori.archivetune.innertube.YouTube
+import moe.rukamori.archivetune.innertube.models.WatchEndpoint
 import com.moshokr.gheera.models.MediaMetadata
 
 class LocalMixQueue(

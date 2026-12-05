@@ -24,7 +24,7 @@ import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import com.moshokr.gheera.BuildConfig
 import com.moshokr.gheera.R
-import com.moshokr.gheera.innertube.NetworkGatekeeper
+import moe.rukamori.archivetune.innertube.NetworkGatekeeper
 import org.json.JSONObject
 import timber.log.Timber
 import java.io.IOException

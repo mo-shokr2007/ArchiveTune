@@ -7,8 +7,8 @@
 
 package com.moshokr.gheera.modules
 
-import com.moshokr.gheera.innertube.NetworkGatekeeper
-import com.moshokr.gheera.innertube.YouTube
+import moe.rukamori.archivetune.innertube.NetworkGatekeeper
+import moe.rukamori.archivetune.innertube.YouTube
 import okhttp3.Credentials
 import okhttp3.Dns
 import okhttp3.OkHttpClient

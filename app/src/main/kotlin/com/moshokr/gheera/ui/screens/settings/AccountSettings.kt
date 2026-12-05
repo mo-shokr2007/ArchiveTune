@@ -112,8 +112,8 @@ import com.moshokr.gheera.constants.SelectedYtmPlaylistsKey
 import com.moshokr.gheera.constants.UseLoginForBrowse
 import com.moshokr.gheera.constants.VisitorDataKey
 import com.moshokr.gheera.constants.YtmSyncKey
-import com.moshokr.gheera.innertube.YouTube
-import com.moshokr.gheera.innertube.utils.hasYouTubeLoginCookie
+import moe.rukamori.archivetune.innertube.YouTube
+import moe.rukamori.archivetune.innertube.utils.hasYouTubeLoginCookie
 import com.moshokr.gheera.ui.component.IconButton
 import com.moshokr.gheera.ui.component.InfoLabel
 import com.moshokr.gheera.ui.component.TextFieldDialog

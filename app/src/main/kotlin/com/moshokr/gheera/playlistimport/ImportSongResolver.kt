@@ -15,8 +15,8 @@ import kotlinx.coroutines.sync.Semaphore
 import kotlinx.coroutines.sync.withPermit
 import com.moshokr.gheera.db.entities.ArtistEntity
 import com.moshokr.gheera.db.entities.Song
-import com.moshokr.gheera.innertube.YouTube
-import com.moshokr.gheera.innertube.models.SongItem
+import moe.rukamori.archivetune.innertube.YouTube
+import moe.rukamori.archivetune.innertube.models.SongItem
 import com.moshokr.gheera.models.ImportSource
 import com.moshokr.gheera.models.ImportedSongResult
 import com.moshokr.gheera.models.toMediaMetadata

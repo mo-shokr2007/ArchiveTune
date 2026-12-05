@@ -112,15 +112,15 @@ import com.moshokr.gheera.db.entities.Playlist
 import com.moshokr.gheera.db.entities.Song
 import com.moshokr.gheera.extensions.toMediaItem
 import com.moshokr.gheera.extensions.togglePlayPause
-import com.moshokr.gheera.innertube.models.AlbumItem
-import com.moshokr.gheera.innertube.models.ArtistItem
-import com.moshokr.gheera.innertube.models.EpisodeItem
-import com.moshokr.gheera.innertube.models.PlaylistItem
-import com.moshokr.gheera.innertube.models.PodcastItem
-import com.moshokr.gheera.innertube.models.SongItem
-import com.moshokr.gheera.innertube.models.WatchEndpoint
-import com.moshokr.gheera.innertube.models.YTItem
-import com.moshokr.gheera.innertube.pages.HomePage
+import moe.rukamori.archivetune.innertube.models.AlbumItem
+import moe.rukamori.archivetune.innertube.models.ArtistItem
+import moe.rukamori.archivetune.innertube.models.EpisodeItem
+import moe.rukamori.archivetune.innertube.models.PlaylistItem
+import moe.rukamori.archivetune.innertube.models.PodcastItem
+import moe.rukamori.archivetune.innertube.models.SongItem
+import moe.rukamori.archivetune.innertube.models.WatchEndpoint
+import moe.rukamori.archivetune.innertube.models.YTItem
+import moe.rukamori.archivetune.innertube.pages.HomePage
 import com.moshokr.gheera.models.MediaMetadata
 import com.moshokr.gheera.models.SimilarRecommendation
 import com.moshokr.gheera.models.toMediaMetadata
@@ -801,7 +801,7 @@ fun SpeedDialSection(
                                     title = localItem.title,
                                     artists =
                                         localItem.artists.map {
-                                            com.moshokr.gheera.innertube.models
+                                            moe.rukamori.archivetune.innertube.models
                                                 .Artist(name = it.name, id = it.id)
                                         },
                                     thumbnail = localItem.song.thumbnailUrl.orEmpty(),
@@ -816,7 +816,7 @@ fun SpeedDialSection(
                                     title = localItem.title,
                                     artists =
                                         localItem.artists.map {
-                                            com.moshokr.gheera.innertube.models
+                                            moe.rukamori.archivetune.innertube.models
                                                 .Artist(name = it.name, id = it.id)
                                         },
                                     year = localItem.album.year,
@@ -2022,7 +2022,7 @@ private fun HomePage.Section.FeaturedCard.toPlaylistItem(): PlaylistItem {
     return PlaylistItem(
         id = id,
         title = title,
-        author = subtitle?.let { com.moshokr.gheera.innertube.models.Artist(name = it, id = null) },
+        author = subtitle?.let { moe.rukamori.archivetune.innertube.models.Artist(name = it, id = null) },
         songCountText = null,
         thumbnail = thumbnail,
         playEndpoint = playEndpoint,

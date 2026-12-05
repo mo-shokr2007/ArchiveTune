@@ -51,11 +51,11 @@ import com.moshokr.gheera.db.entities.PlaylistSong
 import com.moshokr.gheera.extensions.filterBlockedArtists
 import com.moshokr.gheera.extensions.reversed
 import com.moshokr.gheera.extensions.toEnum
-import com.moshokr.gheera.innertube.YouTube
-import com.moshokr.gheera.innertube.models.SongItem
-import com.moshokr.gheera.innertube.models.YTItem
-import com.moshokr.gheera.innertube.models.filterExplicit
-import com.moshokr.gheera.innertube.models.filterVideo
+import moe.rukamori.archivetune.innertube.YouTube
+import moe.rukamori.archivetune.innertube.models.SongItem
+import moe.rukamori.archivetune.innertube.models.YTItem
+import moe.rukamori.archivetune.innertube.models.filterExplicit
+import moe.rukamori.archivetune.innertube.models.filterVideo
 import com.moshokr.gheera.models.PlaylistSuggestion
 import com.moshokr.gheera.models.PlaylistSuggestionPage
 import com.moshokr.gheera.models.PlaylistSuggestionQuery
@@ -502,7 +502,7 @@ class LocalPlaylistViewModel
         }
 
         suspend fun addSongToPlaylist(
-            song: com.moshokr.gheera.innertube.models.SongItem,
+            song: moe.rukamori.archivetune.innertube.models.SongItem,
             browseId: String?,
         ): Boolean {
             return try {

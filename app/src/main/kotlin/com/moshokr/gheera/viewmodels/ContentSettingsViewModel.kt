@@ -34,8 +34,8 @@ import com.moshokr.gheera.aicontentfilter.RefreshAiContentFilterUseCase
 import com.moshokr.gheera.aicontentfilter.UpdateAiContentFilterSettingsUseCase
 import com.moshokr.gheera.db.MusicDatabase
 import com.moshokr.gheera.lyrics.LyricsHelper
-import com.moshokr.gheera.paxsenix.PaxsenixLyrics
-import com.moshokr.gheera.paxsenix.models.PaxsenixStats
+import moe.rukamori.archivetune.paxsenix.PaxsenixLyrics
+import moe.rukamori.archivetune.paxsenix.models.PaxsenixStats
 import com.moshokr.gheera.settings.AppLanguageOption
 import com.moshokr.gheera.settings.AppLanguageSettingsUseCases
 import timber.log.Timber

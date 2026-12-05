@@ -15,7 +15,7 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.flowOn
 import kotlinx.coroutines.withContext
 import com.moshokr.gheera.db.MusicDatabase
-import com.moshokr.gheera.innertube.YouTube
+import moe.rukamori.archivetune.innertube.YouTube
 import com.moshokr.gheera.modules.ModuleCapabilities
 import com.moshokr.gheera.modules.ModuleContentRepository
 import com.moshokr.gheera.modules.ModuleException

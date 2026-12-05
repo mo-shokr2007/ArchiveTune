@@ -58,7 +58,7 @@ import coil3.request.ImageRequest
 import kotlinx.coroutines.flow.distinctUntilChanged
 import com.moshokr.gheera.LocalPlayerAwareWindowInsets
 import com.moshokr.gheera.R
-import com.moshokr.gheera.innertube.models.BrowseEndpoint
+import moe.rukamori.archivetune.innertube.models.BrowseEndpoint
 import com.moshokr.gheera.repository.moodAndGenresArtworkKey
 import com.moshokr.gheera.ui.component.NavigationTitle
 import com.moshokr.gheera.ui.component.shimmer.ShimmerHost

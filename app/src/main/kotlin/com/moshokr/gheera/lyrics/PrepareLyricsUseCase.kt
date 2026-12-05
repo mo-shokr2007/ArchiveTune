@@ -15,14 +15,14 @@ import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.mapLatest
 import kotlinx.coroutines.withContext
-import com.moshokr.gheera.betterlyrics.QRCParser
-import com.moshokr.gheera.betterlyrics.TTMLParser
-import com.moshokr.gheera.betterlyrics.TtmlAgent
-import com.moshokr.gheera.betterlyrics.TtmlAgentType
-import com.moshokr.gheera.betterlyrics.TtmlDocument
-import com.moshokr.gheera.betterlyrics.TtmlLine
-import com.moshokr.gheera.betterlyrics.TtmlTimingMode
-import com.moshokr.gheera.betterlyrics.TtmlTrack
+import moe.rukamori.archivetune.betterlyrics.QRCParser
+import moe.rukamori.archivetune.betterlyrics.TTMLParser
+import moe.rukamori.archivetune.betterlyrics.TtmlAgent
+import moe.rukamori.archivetune.betterlyrics.TtmlAgentType
+import moe.rukamori.archivetune.betterlyrics.TtmlDocument
+import moe.rukamori.archivetune.betterlyrics.TtmlLine
+import moe.rukamori.archivetune.betterlyrics.TtmlTimingMode
+import moe.rukamori.archivetune.betterlyrics.TtmlTrack
 import kotlin.math.roundToLong
 import javax.inject.Inject
 

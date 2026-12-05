@@ -15,8 +15,8 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.withContext
 import com.moshokr.gheera.db.MusicDatabase
 import com.moshokr.gheera.db.entities.PodcastEntity
-import com.moshokr.gheera.innertube.YouTube
-import com.moshokr.gheera.innertube.pages.PodcastPage
+import moe.rukamori.archivetune.innertube.YouTube
+import moe.rukamori.archivetune.innertube.pages.PodcastPage
 import com.moshokr.gheera.models.MediaMetadata
 import com.moshokr.gheera.utils.SyncUtils
 import java.time.LocalDateTime

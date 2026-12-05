@@ -12,7 +12,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.withContext
-import com.moshokr.gheera.innertube.models.EpisodeItem
+import moe.rukamori.archivetune.innertube.models.EpisodeItem
 import com.moshokr.gheera.models.MediaMetadata
 import com.moshokr.gheera.models.toMediaMetadata
 import javax.inject.Inject

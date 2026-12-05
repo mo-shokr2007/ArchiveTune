@@ -7,7 +7,7 @@
 
 package com.moshokr.gheera.models
 
-import com.moshokr.gheera.innertube.models.YTItem
+import moe.rukamori.archivetune.innertube.models.YTItem
 
 data class PlaylistSuggestion(
     val items: List<YTItem>,

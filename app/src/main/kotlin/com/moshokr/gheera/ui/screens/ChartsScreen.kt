@@ -38,8 +38,8 @@ import com.moshokr.gheera.LocalPlayerConnection
 import com.moshokr.gheera.R
 import com.moshokr.gheera.constants.ListItemHeight
 import com.moshokr.gheera.extensions.togglePlayPause
-import com.moshokr.gheera.innertube.models.SongItem
-import com.moshokr.gheera.innertube.models.WatchEndpoint
+import moe.rukamori.archivetune.innertube.models.SongItem
+import moe.rukamori.archivetune.innertube.models.WatchEndpoint
 import com.moshokr.gheera.models.toMediaMetadata
 import com.moshokr.gheera.playback.queues.YouTubeQueue
 import com.moshokr.gheera.ui.component.IconButton

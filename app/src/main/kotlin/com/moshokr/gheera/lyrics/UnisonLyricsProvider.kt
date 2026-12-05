@@ -10,8 +10,8 @@ package com.moshokr.gheera.lyrics
 import android.content.Context
 import android.util.Log
 import com.moshokr.gheera.constants.EnableUnisonLyricsKey
-import com.moshokr.gheera.unison.Unison
-import com.moshokr.gheera.unison.models.UnisonLyrics
+import moe.rukamori.archivetune.unison.Unison
+import moe.rukamori.archivetune.unison.models.UnisonLyrics
 import com.moshokr.gheera.utils.GlobalLog
 import com.moshokr.gheera.utils.dataStore
 import com.moshokr.gheera.utils.get

@@ -7,7 +7,7 @@
 
 package com.moshokr.gheera.playback
 
-import com.moshokr.gheera.innertube.pages.QueueChip
+import moe.rukamori.archivetune.innertube.pages.QueueChip
 
 data class QueueRecommendations(
     val chips: List<QueueChip> = emptyList(),

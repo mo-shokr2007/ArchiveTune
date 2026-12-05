@@ -31,7 +31,7 @@ import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.withTimeout
 import kotlinx.coroutines.withTimeoutOrNull
-import com.moshokr.gheera.innertube.YouTube
+import moe.rukamori.archivetune.innertube.YouTube
 import com.moshokr.gheera.morideobfuscator.youtubei.YoutubeiNetworkConfiguration
 import com.moshokr.gheera.playback.stream.PlaybackHttpClient
 import com.moshokr.gheera.playback.stream.playbackNetworkConfiguration

@@ -13,7 +13,7 @@ import com.moshokr.gheera.constants.EnableYouLyPlusLyricsKey
 import com.moshokr.gheera.utils.GlobalLog
 import com.moshokr.gheera.utils.dataStore
 import com.moshokr.gheera.utils.get
-import com.moshokr.gheera.youlyplus.YouLyPlus
+import moe.rukamori.archivetune.youlyplus.YouLyPlus
 
 object YouLyPlusLyricsProvider : LyricsProvider {
     init {

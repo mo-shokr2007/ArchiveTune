@@ -19,8 +19,8 @@ import kotlinx.coroutines.withContext
 import com.moshokr.gheera.constants.HistorySource
 import com.moshokr.gheera.db.MusicDatabase
 import com.moshokr.gheera.db.entities.EventWithSong
-import com.moshokr.gheera.innertube.YouTube
-import com.moshokr.gheera.innertube.pages.HistoryPage
+import moe.rukamori.archivetune.innertube.YouTube
+import moe.rukamori.archivetune.innertube.pages.HistoryPage
 import com.moshokr.gheera.utils.reportException
 import timber.log.Timber
 import java.time.DayOfWeek

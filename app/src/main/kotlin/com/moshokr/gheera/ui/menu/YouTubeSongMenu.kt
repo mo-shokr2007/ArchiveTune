@@ -56,7 +56,7 @@ import com.moshokr.gheera.constants.ExternalDownloaderPackageKey
 import com.moshokr.gheera.constants.ListItemHeight
 import com.moshokr.gheera.constants.SpeedDialSongIdsKey
 import com.moshokr.gheera.extensions.toMediaItem
-import com.moshokr.gheera.innertube.models.SongItem
+import moe.rukamori.archivetune.innertube.models.SongItem
 import com.moshokr.gheera.models.MediaMetadata
 import com.moshokr.gheera.models.toMediaMetadata
 import com.moshokr.gheera.playback.ExoDownloadService

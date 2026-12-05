@@ -7,7 +7,7 @@
 
 package com.moshokr.gheera.utils
 
-import com.moshokr.gheera.innertube.YouTube
+import moe.rukamori.archivetune.innertube.YouTube
 import java.net.InetSocketAddress
 import java.net.Proxy
 

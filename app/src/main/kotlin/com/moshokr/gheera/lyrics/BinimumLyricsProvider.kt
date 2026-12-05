@@ -10,7 +10,7 @@ package com.moshokr.gheera.lyrics
 import android.content.Context
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import com.moshokr.gheera.binimum.BinimumLyrics
+import moe.rukamori.archivetune.binimum.BinimumLyrics
 import com.moshokr.gheera.constants.EnableBinimumLyricsKey
 import com.moshokr.gheera.utils.dataStore
 import com.moshokr.gheera.utils.get

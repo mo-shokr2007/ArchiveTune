@@ -13,9 +13,9 @@ import kotlinx.coroutines.sync.Semaphore
 import kotlinx.coroutines.sync.withPermit
 import kotlinx.coroutines.withContext
 import com.moshokr.gheera.browse.GenreSource
-import com.moshokr.gheera.innertube.YouTube
-import com.moshokr.gheera.innertube.models.BrowseEndpoint
-import com.moshokr.gheera.innertube.pages.BrowseResult
+import moe.rukamori.archivetune.innertube.YouTube
+import moe.rukamori.archivetune.innertube.models.BrowseEndpoint
+import moe.rukamori.archivetune.innertube.pages.BrowseResult
 import javax.inject.Inject
 import javax.inject.Singleton
 

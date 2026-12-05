@@ -97,8 +97,8 @@ import com.moshokr.gheera.constants.PureBlackKey
 import com.moshokr.gheera.db.entities.Playlist
 import com.moshokr.gheera.extensions.move
 import com.moshokr.gheera.extensions.toMediaItem
-import com.moshokr.gheera.innertube.models.PlaylistItem
-import com.moshokr.gheera.innertube.models.WatchEndpoint
+import moe.rukamori.archivetune.innertube.models.PlaylistItem
+import moe.rukamori.archivetune.innertube.models.WatchEndpoint
 import com.moshokr.gheera.playback.queues.ListQueue
 import com.moshokr.gheera.ui.component.CreatePlaylistDialog
 import com.moshokr.gheera.ui.component.LocalMenuState

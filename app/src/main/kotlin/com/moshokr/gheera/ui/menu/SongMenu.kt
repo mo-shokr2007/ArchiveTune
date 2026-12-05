@@ -73,7 +73,7 @@ import com.moshokr.gheera.db.entities.Event
 import com.moshokr.gheera.db.entities.PlaylistSong
 import com.moshokr.gheera.db.entities.Song
 import com.moshokr.gheera.extensions.toMediaItem
-import com.moshokr.gheera.innertube.YouTube
+import moe.rukamori.archivetune.innertube.YouTube
 import com.moshokr.gheera.models.toMediaMetadata
 import com.moshokr.gheera.playback.ExoDownloadService
 import com.moshokr.gheera.playback.queues.YouTubeQueue

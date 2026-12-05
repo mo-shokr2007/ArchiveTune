@@ -30,11 +30,11 @@ import com.moshokr.gheera.constants.SelectedYtmPlaylistsKey
 import com.moshokr.gheera.constants.VisitorDataKey
 import com.moshokr.gheera.constants.WebClientPoTokenEnabledKey
 import com.moshokr.gheera.constants.YtmSyncKey
-import com.moshokr.gheera.innertube.PlaybackAuthState
-import com.moshokr.gheera.innertube.YouTube
-import com.moshokr.gheera.innertube.models.AccountInfo
-import com.moshokr.gheera.innertube.utils.hasYouTubeLoginCookie
-import com.moshokr.gheera.innertube.utils.hasCompleteYouTubeLoginCookies
+import moe.rukamori.archivetune.innertube.PlaybackAuthState
+import moe.rukamori.archivetune.innertube.YouTube
+import moe.rukamori.archivetune.innertube.models.AccountInfo
+import moe.rukamori.archivetune.innertube.utils.hasYouTubeLoginCookie
+import moe.rukamori.archivetune.innertube.utils.hasCompleteYouTubeLoginCookies
 import com.moshokr.gheera.playback.stream.ResolveAudioStreamUseCase
 import com.moshokr.gheera.utils.SavedAccount
 import com.moshokr.gheera.utils.dataStore

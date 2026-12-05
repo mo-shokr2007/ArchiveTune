@@ -51,7 +51,7 @@ import com.moshokr.gheera.db.entities.Song
 import com.moshokr.gheera.extensions.isSyncEnabled
 import com.moshokr.gheera.extensions.isUserLoggedIn
 import com.moshokr.gheera.extensions.toMediaItem
-import com.moshokr.gheera.innertube.YouTube
+import moe.rukamori.archivetune.innertube.YouTube
 import com.moshokr.gheera.playback.ExoDownloadService
 import com.moshokr.gheera.playback.queues.ListQueue
 import com.moshokr.gheera.playback.queues.YouTubeQueue

@@ -8,7 +8,7 @@
 package com.moshokr.gheera.models
 
 import com.moshokr.gheera.db.entities.LocalItem
-import com.moshokr.gheera.innertube.models.YTItem
+import moe.rukamori.archivetune.innertube.models.YTItem
 
 data class SimilarRecommendation(
     val title: LocalItem,

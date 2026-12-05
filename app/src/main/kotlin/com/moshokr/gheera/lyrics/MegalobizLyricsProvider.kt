@@ -11,7 +11,7 @@ import android.content.Context
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import com.moshokr.gheera.constants.EnableMegalobizLyricsKey
-import com.moshokr.gheera.megalobiz.MegalobizLyrics
+import moe.rukamori.archivetune.megalobiz.MegalobizLyrics
 import com.moshokr.gheera.utils.dataStore
 import com.moshokr.gheera.utils.get
 

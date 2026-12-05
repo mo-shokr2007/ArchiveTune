@@ -29,8 +29,8 @@ import com.moshokr.gheera.constants.HideVideoKey
 import com.moshokr.gheera.db.MusicDatabase
 import com.moshokr.gheera.extensions.filterBlockedArtists
 import com.moshokr.gheera.extensions.filterVideo
-import com.moshokr.gheera.innertube.YouTube
-import com.moshokr.gheera.innertube.models.AlbumItem
+import moe.rukamori.archivetune.innertube.YouTube
+import moe.rukamori.archivetune.innertube.models.AlbumItem
 import com.moshokr.gheera.utils.dataStore
 import com.moshokr.gheera.utils.reportException
 import javax.inject.Inject

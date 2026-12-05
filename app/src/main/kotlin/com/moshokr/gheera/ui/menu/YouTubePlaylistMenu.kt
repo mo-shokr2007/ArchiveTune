@@ -63,10 +63,10 @@ import com.moshokr.gheera.constants.ThumbnailCornerRadius
 import com.moshokr.gheera.db.entities.PlaylistEntity
 import com.moshokr.gheera.db.entities.PlaylistSongMap
 import com.moshokr.gheera.extensions.toMediaItem
-import com.moshokr.gheera.innertube.YouTube
-import com.moshokr.gheera.innertube.models.PlaylistItem
-import com.moshokr.gheera.innertube.models.SongItem
-import com.moshokr.gheera.innertube.utils.completed
+import moe.rukamori.archivetune.innertube.YouTube
+import moe.rukamori.archivetune.innertube.models.PlaylistItem
+import moe.rukamori.archivetune.innertube.models.SongItem
+import moe.rukamori.archivetune.innertube.utils.completed
 import com.moshokr.gheera.models.MediaMetadata
 import com.moshokr.gheera.models.toMediaMetadata
 import com.moshokr.gheera.playback.ExoDownloadService

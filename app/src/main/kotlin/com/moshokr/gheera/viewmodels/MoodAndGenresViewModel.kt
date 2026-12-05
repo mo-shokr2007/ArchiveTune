@@ -12,9 +12,9 @@ import androidx.lifecycle.viewModelScope
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.launch
-import com.moshokr.gheera.innertube.YouTube
-import com.moshokr.gheera.innertube.models.BrowseEndpoint
-import com.moshokr.gheera.innertube.pages.MoodAndGenres
+import moe.rukamori.archivetune.innertube.YouTube
+import moe.rukamori.archivetune.innertube.models.BrowseEndpoint
+import moe.rukamori.archivetune.innertube.pages.MoodAndGenres
 import com.moshokr.gheera.repository.MoodAndGenresArtworkRepository
 import com.moshokr.gheera.utils.reportException
 import javax.inject.Inject

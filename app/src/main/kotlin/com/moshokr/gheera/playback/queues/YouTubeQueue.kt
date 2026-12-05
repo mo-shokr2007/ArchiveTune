@@ -11,11 +11,11 @@ import androidx.media3.common.MediaItem
 import kotlinx.coroutines.Dispatchers.IO
 import kotlinx.coroutines.withContext
 import com.moshokr.gheera.extensions.toMediaItem
-import com.moshokr.gheera.innertube.YouTube
-import com.moshokr.gheera.innertube.models.WatchEndpoint
+import moe.rukamori.archivetune.innertube.YouTube
+import moe.rukamori.archivetune.innertube.models.WatchEndpoint
 import com.moshokr.gheera.models.MediaMetadata
-import com.moshokr.gheera.innertube.pages.QueueChip
-import com.moshokr.gheera.innertube.pages.NextResult
+import moe.rukamori.archivetune.innertube.pages.QueueChip
+import moe.rukamori.archivetune.innertube.pages.NextResult
 import com.moshokr.gheera.playback.withQueueEntry
 
 class YouTubeQueue(

@@ -8,7 +8,7 @@
 package com.moshokr.gheera.ui.menu
 
 import com.moshokr.gheera.db.entities.PlaylistSongMap
-import com.moshokr.gheera.innertube.YouTube
+import moe.rukamori.archivetune.innertube.YouTube
 
 suspend fun removeSongFromRemotePlaylist(
     playlistBrowseId: String,

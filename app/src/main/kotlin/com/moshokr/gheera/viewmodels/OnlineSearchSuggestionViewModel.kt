@@ -29,10 +29,10 @@ import com.moshokr.gheera.constants.HideExplicitKey
 import com.moshokr.gheera.constants.HideVideoKey
 import com.moshokr.gheera.db.MusicDatabase
 import com.moshokr.gheera.db.entities.SearchHistory
-import com.moshokr.gheera.innertube.YouTube
-import com.moshokr.gheera.innertube.models.YTItem
-import com.moshokr.gheera.innertube.models.filterExplicit
-import com.moshokr.gheera.innertube.models.filterVideo
+import moe.rukamori.archivetune.innertube.YouTube
+import moe.rukamori.archivetune.innertube.models.YTItem
+import moe.rukamori.archivetune.innertube.models.filterExplicit
+import moe.rukamori.archivetune.innertube.models.filterVideo
 import com.moshokr.gheera.utils.dataStore
 import com.moshokr.gheera.utils.getAsync
 import java.io.IOException

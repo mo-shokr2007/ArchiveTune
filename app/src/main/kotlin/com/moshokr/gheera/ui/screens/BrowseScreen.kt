@@ -53,10 +53,10 @@ import com.moshokr.gheera.browse.BrowseScreenState
 import com.moshokr.gheera.browse.BrowseUiState
 import com.moshokr.gheera.constants.GridThumbnailHeight
 import com.moshokr.gheera.extensions.toMediaItem
-import com.moshokr.gheera.innertube.models.AlbumItem
-import com.moshokr.gheera.innertube.models.ArtistItem
-import com.moshokr.gheera.innertube.models.PlaylistItem
-import com.moshokr.gheera.innertube.models.YTItem
+import moe.rukamori.archivetune.innertube.models.AlbumItem
+import moe.rukamori.archivetune.innertube.models.ArtistItem
+import moe.rukamori.archivetune.innertube.models.PlaylistItem
+import moe.rukamori.archivetune.innertube.models.YTItem
 import com.moshokr.gheera.playback.queues.ListQueue
 import com.moshokr.gheera.ui.component.IconButton
 import com.moshokr.gheera.ui.component.LocalMenuState

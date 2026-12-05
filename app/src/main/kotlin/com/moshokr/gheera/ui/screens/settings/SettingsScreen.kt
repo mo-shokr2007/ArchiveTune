@@ -74,7 +74,7 @@ import com.moshokr.gheera.constants.AccountChannelHandleKey
 import com.moshokr.gheera.constants.AccountEmailKey
 import com.moshokr.gheera.constants.AccountNameKey
 import com.moshokr.gheera.constants.InnerTubeCookieKey
-import com.moshokr.gheera.innertube.utils.hasYouTubeLoginCookie
+import moe.rukamori.archivetune.innertube.utils.hasYouTubeLoginCookie
 import com.moshokr.gheera.ui.component.IconButton
 import com.moshokr.gheera.ui.utils.appBarScrollBehavior
 import com.moshokr.gheera.ui.utils.backToMain

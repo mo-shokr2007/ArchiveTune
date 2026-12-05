@@ -19,7 +19,7 @@ import com.moshokr.gheera.constants.AudioQualityKey
 import com.moshokr.gheera.constants.LowDataModeKey
 import com.moshokr.gheera.constants.PreloadNextSongKey
 import com.moshokr.gheera.extensions.toEnum
-import com.moshokr.gheera.innertube.PlaybackAuthState
+import moe.rukamori.archivetune.innertube.PlaybackAuthState
 import com.moshokr.gheera.utils.dataStore
 import com.moshokr.gheera.utils.toPlaybackAuthState
 import javax.inject.Inject

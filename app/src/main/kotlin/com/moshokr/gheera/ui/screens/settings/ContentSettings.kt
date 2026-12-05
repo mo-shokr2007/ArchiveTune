@@ -41,7 +41,7 @@ import androidx.navigation.NavController
 import com.moshokr.gheera.LocalPlayerAwareWindowInsets
 import com.moshokr.gheera.R
 import com.moshokr.gheera.constants.*
-import com.moshokr.gheera.innertube.YouTube
+import moe.rukamori.archivetune.innertube.YouTube
 import com.moshokr.gheera.settings.AppLanguageOption
 import com.moshokr.gheera.ui.component.EditTextPreference
 import com.moshokr.gheera.ui.component.IconButton

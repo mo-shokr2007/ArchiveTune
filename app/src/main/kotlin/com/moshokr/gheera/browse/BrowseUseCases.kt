@@ -10,8 +10,8 @@ package com.moshokr.gheera.browse
 import androidx.annotation.StringRes
 import com.google.common.collect.ImmutableList
 import com.moshokr.gheera.R
-import com.moshokr.gheera.innertube.models.PODCAST_LIBRARY_BROWSE_ID
-import com.moshokr.gheera.innertube.models.YTItem
+import moe.rukamori.archivetune.innertube.models.PODCAST_LIBRARY_BROWSE_ID
+import moe.rukamori.archivetune.innertube.models.YTItem
 import javax.inject.Inject
 
 data class BrowseLoadResult(

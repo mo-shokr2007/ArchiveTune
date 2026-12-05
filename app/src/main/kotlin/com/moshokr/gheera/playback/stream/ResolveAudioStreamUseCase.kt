@@ -28,8 +28,8 @@ import kotlinx.coroutines.guava.future
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import com.moshokr.gheera.constants.DataSyncIdKey
-import com.moshokr.gheera.innertube.PlaybackAuthState
-import com.moshokr.gheera.innertube.YouTube
+import moe.rukamori.archivetune.innertube.PlaybackAuthState
+import moe.rukamori.archivetune.innertube.YouTube
 import com.moshokr.gheera.morideobfuscator.youtubei.YoutubeiException
 import com.moshokr.gheera.morideobfuscator.youtubei.YoutubeiFailureKind
 import com.moshokr.gheera.morideobfuscator.youtubei.YoutubeiNetworkConfiguration

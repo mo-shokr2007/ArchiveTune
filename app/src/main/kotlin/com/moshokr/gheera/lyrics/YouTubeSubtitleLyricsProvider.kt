@@ -8,7 +8,7 @@
 package com.moshokr.gheera.lyrics
 
 import android.content.Context
-import com.moshokr.gheera.innertube.YouTube
+import moe.rukamori.archivetune.innertube.YouTube
 import com.moshokr.gheera.utils.YTPlayerUtils
 
 object YouTubeSubtitleLyricsProvider : LyricsProvider {

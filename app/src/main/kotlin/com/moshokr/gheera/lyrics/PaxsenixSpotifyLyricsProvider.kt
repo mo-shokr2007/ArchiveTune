@@ -9,7 +9,7 @@ package com.moshokr.gheera.lyrics
 
 import android.content.Context
 import com.moshokr.gheera.constants.EnablePaxsenixSpotifyLyricsKey
-import com.moshokr.gheera.paxsenix.PaxsenixLyrics
+import moe.rukamori.archivetune.paxsenix.PaxsenixLyrics
 import com.moshokr.gheera.utils.dataStore
 import com.moshokr.gheera.utils.get
 

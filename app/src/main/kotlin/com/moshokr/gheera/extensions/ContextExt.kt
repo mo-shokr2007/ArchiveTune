@@ -12,7 +12,7 @@ import android.net.ConnectivityManager
 import android.net.NetworkCapabilities
 import com.moshokr.gheera.constants.InnerTubeCookieKey
 import com.moshokr.gheera.constants.YtmSyncKey
-import com.moshokr.gheera.innertube.utils.hasYouTubeLoginCookie
+import moe.rukamori.archivetune.innertube.utils.hasYouTubeLoginCookie
 import com.moshokr.gheera.utils.dataStore
 import com.moshokr.gheera.utils.get
 

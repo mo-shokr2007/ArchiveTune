@@ -34,7 +34,7 @@ import com.moshokr.gheera.db.entities.ListeningSummary
 import com.moshokr.gheera.db.entities.ListeningTotals
 import com.moshokr.gheera.db.entities.Song
 import com.moshokr.gheera.db.entities.SongWithStats
-import com.moshokr.gheera.innertube.YouTube
+import moe.rukamori.archivetune.innertube.YouTube
 import com.moshokr.gheera.ui.screens.OptionStats
 import com.moshokr.gheera.utils.reportException
 import java.time.Duration

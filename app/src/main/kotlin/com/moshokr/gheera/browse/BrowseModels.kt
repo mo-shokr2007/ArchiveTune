@@ -10,8 +10,8 @@ package com.moshokr.gheera.browse
 import androidx.annotation.StringRes
 import androidx.compose.runtime.Immutable
 import com.google.common.collect.ImmutableList
-import com.moshokr.gheera.innertube.models.EpisodeItem
-import com.moshokr.gheera.innertube.models.YTItem
+import moe.rukamori.archivetune.innertube.models.EpisodeItem
+import moe.rukamori.archivetune.innertube.models.YTItem
 
 sealed interface BrowseScreenState {
     data object Loading : BrowseScreenState

@@ -54,7 +54,7 @@ import com.moshokr.gheera.db.entities.FormatEntity
 import com.moshokr.gheera.di.DownloadCache
 import com.moshokr.gheera.di.PlayerCache
 import com.moshokr.gheera.downloads.DownloadedArtworkRepository
-import com.moshokr.gheera.innertube.YouTube
+import moe.rukamori.archivetune.innertube.YouTube
 import com.moshokr.gheera.models.toMediaMetadata
 import com.moshokr.gheera.playback.stream.AudioStreamRequest
 import com.moshokr.gheera.playback.stream.PlaybackHttpClient

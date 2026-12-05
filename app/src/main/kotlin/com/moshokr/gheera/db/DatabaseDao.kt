@@ -64,10 +64,10 @@ import com.moshokr.gheera.db.entities.SongWithStats
 import com.moshokr.gheera.db.entities.TagEntity
 import com.moshokr.gheera.extensions.reversed
 import com.moshokr.gheera.extensions.toSQLiteQuery
-import com.moshokr.gheera.innertube.models.PlaylistItem
-import com.moshokr.gheera.innertube.models.SongItem
-import com.moshokr.gheera.innertube.pages.AlbumPage
-import com.moshokr.gheera.innertube.pages.ArtistPage
+import moe.rukamori.archivetune.innertube.models.PlaylistItem
+import moe.rukamori.archivetune.innertube.models.SongItem
+import moe.rukamori.archivetune.innertube.pages.AlbumPage
+import moe.rukamori.archivetune.innertube.pages.ArtistPage
 import com.moshokr.gheera.models.MediaMetadata
 import com.moshokr.gheera.models.toMediaMetadata
 import com.moshokr.gheera.ui.utils.YtimgResizePolicy

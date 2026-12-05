@@ -43,8 +43,8 @@ import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
 import coil3.request.ImageRequest
 import com.moshokr.gheera.R
-import com.moshokr.gheera.innertube.models.SongItem
-import com.moshokr.gheera.innertube.models.YTItem
+import moe.rukamori.archivetune.innertube.models.SongItem
+import moe.rukamori.archivetune.innertube.models.YTItem
 import com.moshokr.gheera.ui.utils.YtimgResizePolicy
 import com.moshokr.gheera.ui.utils.resize
 

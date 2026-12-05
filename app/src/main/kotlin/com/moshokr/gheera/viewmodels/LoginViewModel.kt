@@ -19,7 +19,7 @@ import kotlinx.coroutines.launch
 import com.moshokr.gheera.auth.CompleteYouTubeLoginUseCase
 import com.moshokr.gheera.auth.MissingYouTubeDataSyncIdException
 import com.moshokr.gheera.auth.UpdateYouTubeLoginContextUseCase
-import com.moshokr.gheera.innertube.PlaybackAuthState
+import moe.rukamori.archivetune.innertube.PlaybackAuthState
 import timber.log.Timber
 import javax.inject.Inject
 

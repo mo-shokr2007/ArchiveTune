@@ -9,10 +9,10 @@ package com.moshokr.gheera.search
 
 import androidx.compose.runtime.Immutable
 import com.google.common.collect.ImmutableList
-import com.moshokr.gheera.innertube.models.AlbumItem
-import com.moshokr.gheera.innertube.models.ArtistItem
-import com.moshokr.gheera.innertube.models.SongItem
-import com.moshokr.gheera.innertube.pages.MoodAndGenres
+import moe.rukamori.archivetune.innertube.models.AlbumItem
+import moe.rukamori.archivetune.innertube.models.ArtistItem
+import moe.rukamori.archivetune.innertube.models.SongItem
+import moe.rukamori.archivetune.innertube.pages.MoodAndGenres
 import com.moshokr.gheera.repository.SearchDiscoveryRepository
 import javax.inject.Inject
 

@@ -22,10 +22,10 @@ import kotlinx.coroutines.sync.withPermit
 import com.moshokr.gheera.R
 import com.moshokr.gheera.constants.QuickPicks
 import com.moshokr.gheera.constants.QuickPicksDisplayMode
-import com.moshokr.gheera.innertube.models.PlaylistItem
-import com.moshokr.gheera.innertube.models.SongItem
-import com.moshokr.gheera.innertube.models.YTItem
-import com.moshokr.gheera.innertube.pages.HomePage
+import moe.rukamori.archivetune.innertube.models.PlaylistItem
+import moe.rukamori.archivetune.innertube.models.SongItem
+import moe.rukamori.archivetune.innertube.models.YTItem
+import moe.rukamori.archivetune.innertube.pages.HomePage
 import java.util.Locale
 import javax.inject.Inject
 

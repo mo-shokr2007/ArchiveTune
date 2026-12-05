@@ -26,11 +26,11 @@ import com.moshokr.gheera.constants.HideExplicitKey
 import com.moshokr.gheera.constants.HideVideoKey
 import com.moshokr.gheera.db.MusicDatabase
 import com.moshokr.gheera.extensions.filterBlockedArtists
-import com.moshokr.gheera.innertube.YouTube
-import com.moshokr.gheera.innertube.models.AlbumItem
-import com.moshokr.gheera.innertube.models.AlbumReleaseType
-import com.moshokr.gheera.innertube.models.filterExplicit
-import com.moshokr.gheera.innertube.models.filterVideo
+import moe.rukamori.archivetune.innertube.YouTube
+import moe.rukamori.archivetune.innertube.models.AlbumItem
+import moe.rukamori.archivetune.innertube.models.AlbumReleaseType
+import moe.rukamori.archivetune.innertube.models.filterExplicit
+import moe.rukamori.archivetune.innertube.models.filterVideo
 import com.moshokr.gheera.utils.dataStore
 import com.moshokr.gheera.utils.get
 import com.moshokr.gheera.utils.reportException

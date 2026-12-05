@@ -9,7 +9,7 @@ package com.moshokr.gheera.lyrics
 
 import android.content.Context
 import android.util.Log
-import com.moshokr.gheera.betterlyrics.BetterLyrics
+import moe.rukamori.archivetune.betterlyrics.BetterLyrics
 import com.moshokr.gheera.constants.EnableBetterLyricsKey
 import com.moshokr.gheera.utils.GlobalLog
 import com.moshokr.gheera.utils.dataStore
