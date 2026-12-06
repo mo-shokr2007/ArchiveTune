@@ -99,6 +99,7 @@ jobs:
             adb install -r "$(find apk -name '*universal*.apk' | head -1)"
             adb shell pm list packages | grep gheera || true
             adb shell settings put global hide_error_dialogs 1 || true
+            adb shell pm grant com.moshokr.gheera android.permission.POST_NOTIFICATIONS || true
             adb shell am start -W -n com.moshokr.gheera/.MainActivity || true
             sleep 35
             adb exec-out screencap -p > shot-01-welcome.png
@@ -106,7 +107,8 @@ jobs:
             adb pull /sdcard/ui.xml ui-01-welcome.xml || true
             adb shell dumpsys window | grep -E "mCurrentFocus|mFocusedApp" || true
             python3 scripts/ci/android_ui.py texts
-            python3 scripts/ci/android_ui.py walk "^(يلا نبدأ|ابدأ الاستماع|ابدأ الآن|التالي|متابعة|تخطي دلوقتي|تخطي|ليس الآن|سماح|السماح|تم|حسناً|حسنا|موافق|Next|Continue|Skip|Not now|Start|Done|OK|Allow)$" 8 "خطوة [0-9٠-٩]+ من [0-9٠-٩]+|^[0-9٠-٩]+/[0-9٠-٩]+$"
+            # Only in-app navigation controls: tapping "سماح"/Allow opens a system dialog that blocks the walk.
+            python3 scripts/ci/android_ui.py walk "^(يلا نبدأ|ابدأ الاستماع|ابدأ الآن|التالي|متابعة|تخطي دلوقتي|تخطي|ليس الآن|Next|Continue|Skip|Not now|Start)$" 8 "خطوة [0-9٠-٩]+ من [0-9٠-٩]+|^[0-9٠-٩]+/[0-9٠-٩]+$"
             sleep 8
             adb exec-out screencap -p > shot-02-main.png
             adb shell uiautomator dump /sdcard/ui2.xml || true
