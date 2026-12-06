@@ -78,10 +78,8 @@ jobs:
             pwd
             ls -la
             ls -la apk || true
-            APK=$(ls -1 apk/*.apk 2>/dev/null | head -1)
-            if [ -z "$APK" ]; then APK=$(find "$GITHUB_WORKSPACE" -name "*.apk" -not -path "*/.git/*" | head -1); fi
-            echo "APK: $APK"
-            adb install -r "$APK"
+            ls -1 apk/*.apk
+            adb install -r "$(ls -1 apk/*.apk | head -1)"
             adb shell pm list packages | grep gheera || true
             adb shell am start -W -n com.moshokr.gheera/.MainActivity || true
             sleep 35
