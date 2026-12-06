@@ -95,9 +95,12 @@ jobs:
             timeout 300 sh -c 'until adb shell service check package 2>/dev/null | grep -q "found"; do sleep 5; done'
             sleep 10
             adb shell getprop persist.sys.locale || true
-            ls -1 apk/*.apk
-            adb install -r "$(ls -1 apk/*universal*.apk | head -1)"
+            find apk -name '*.apk' -print
+            apkfile=$(find apk -name '*universal*.apk' | head -1)
+            echo "installing $apkfile"
+            adb install -r "$apkfile"
             adb shell pm list packages | grep gheera || true
+            adb shell settings put global hide_error_dialogs 1 || true
             adb shell am start -W -n com.moshokr.gheera/.MainActivity || true
             sleep 35
             adb exec-out screencap -p > shot-01-welcome.png
