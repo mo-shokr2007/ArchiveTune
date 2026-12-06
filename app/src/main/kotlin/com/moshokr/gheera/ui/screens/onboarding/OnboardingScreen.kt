@@ -101,6 +101,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalLayoutDirection
@@ -369,7 +370,11 @@ private fun OnboardingFlow(
     val accentColor by animateColorAsState(palette.accent, colorSpec, label = "onboardingAccent")
     val onAccentColor by animateColorAsState(palette.onAccent, colorSpec, label = "onboardingOnAccent")
 
-    BoxWithConstraints(Modifier.fillMaxSize().background(stageColor)) {
+    BoxWithConstraints(
+        Modifier
+            .fillMaxSize()
+            .background(Brush.verticalGradient(listOf(stageColor, GheeraStageBottom))),
+    ) {
         val twoPane = maxWidth > maxHeight && maxWidth >= 600.dp
         if (twoPane) {
             Row(Modifier.fillMaxSize()) {
@@ -1392,20 +1397,23 @@ private data class OnboardingPalette(
 
 @Composable
 @ReadOnlyComposable
-private fun OnboardingPageId.palette(): OnboardingPalette {
-    val colors = MaterialTheme.colorScheme
-    return when (this) {
-        OnboardingPageId.PERMISSIONS -> {
-            OnboardingPalette(colors.secondaryContainer, colors.onSecondaryContainer, colors.secondary, colors.onSecondary)
-        }
-        OnboardingPageId.LOGIN -> {
-            OnboardingPalette(colors.tertiaryContainer, colors.onTertiaryContainer, colors.tertiary, colors.onTertiary)
-        }
-        OnboardingPageId.WELCOME, OnboardingPageId.COMMUNITY -> {
-            OnboardingPalette(colors.primaryContainer, colors.onPrimaryContainer, colors.primary, colors.onPrimary)
-        }
+private val GheeraStage = Color(0xFF0B1224)
+private val GheeraStageBottom = Color(0xFF05070D)
+private val GheeraOnStage = Color(0xFFE9EDFF)
+private val GheeraAccent = Color(0xFFA9B8F5)
+private val GheeraAccentSoft = Color(0xFF8FB3F5)
+private val GheeraAccentViolet = Color(0xFFC0A9F5)
+private val GheeraOnAccent = Color(0xFF0B1224)
+
+private fun OnboardingPageId.palette(): OnboardingPalette =
+    when (this) {
+        OnboardingPageId.PERMISSIONS ->
+            OnboardingPalette(GheeraStage, GheeraOnStage, GheeraAccentSoft, GheeraOnAccent)
+        OnboardingPageId.LOGIN ->
+            OnboardingPalette(GheeraStage, GheeraOnStage, GheeraAccentViolet, GheeraOnAccent)
+        OnboardingPageId.WELCOME, OnboardingPageId.COMMUNITY ->
+            OnboardingPalette(GheeraStage, GheeraOnStage, GheeraAccent, GheeraOnAccent)
     }
-}
 
 private fun OnboardingPageId.heroPolygon(): RoundedPolygon =
     when (this) {
