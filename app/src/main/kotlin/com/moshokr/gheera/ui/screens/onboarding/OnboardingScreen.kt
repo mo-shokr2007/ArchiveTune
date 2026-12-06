@@ -1395,8 +1395,6 @@ private data class OnboardingPalette(
     val onAccent: Color,
 )
 
-@Composable
-@ReadOnlyComposable
 private val GheeraStage = Color(0xFF0B1224)
 private val GheeraStageBottom = Color(0xFF05070D)
 private val GheeraOnStage = Color(0xFFE9EDFF)
@@ -1405,6 +1403,8 @@ private val GheeraAccentSoft = Color(0xFF8FB3F5)
 private val GheeraAccentViolet = Color(0xFFC0A9F5)
 private val GheeraOnAccent = Color(0xFF0B1224)
 
+@Composable
+@ReadOnlyComposable
 private fun OnboardingPageId.palette(): OnboardingPalette =
     when (this) {
         OnboardingPageId.PERMISSIONS ->
