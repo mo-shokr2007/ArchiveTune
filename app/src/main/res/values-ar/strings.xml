@@ -1074,4 +1074,28 @@
     <string name="scheduled_backup_load_failed">تعذر تحميل إعدادات النسخ الاحتياطي المجدول</string>
     <string name="scheduled_backup_update_failed">تعذر حفظ إعدادات النسخ الاحتياطي المجدول</string>
     <string name="gatekeeper_connection_blocked">تم حظر الاتصال بواسطة ArchiveTune Remote. لم يتم التحقق من هذا التطبيق كإصدار رسمي من ArchiveTune. قم بتثبيت إصدار رسمي من https://github.com/rukamori/ArchiveTune أو https://t.me/ArchiveTuneGC.</string>
+
+    <!-- Gheera onboarding, Arabic -->
+    <string name="onboarding_continue">متابعة</string>
+    <string name="onboarding_get_started">يلا نبدأ</string>
+    <string name="onboarding_login_benefits_title">حسابك بيساعد غيرة</string>
+    <string name="onboarding_login_optional">اختياري. تقدر تسجّل الدخول بعدين من الإعدادات.</string>
+    <string name="onboarding_login_skip">تخطّي دلوقتي</string>
+    <string name="onboarding_open_settings">افتح الإعدادات</string>
+    <string name="onboarding_permission_action_description">%1$s: %2$s</string>
+    <string name="onboarding_permission_approval_at_use">أندرويد بيسأل لما التعرّف يبدأ</string>
+    <string name="onboarding_permission_blocked">مش مسموح · غيّرها من إعدادات أندرويد</string>
+    <string name="onboarding_permission_group_essentials">الأساسيات</string>
+    <string name="onboarding_permission_group_essentials_desc">مفيدة لتنبيهات التشغيل ومكتبة الموسيقى اللي على تليفونك.</string>
+    <string name="onboarding_permission_group_extras">إضافات</string>
+    <string name="onboarding_permission_group_extras_desc">فعّل التعرّف على الموسيقى وأجهزة البلوتوث والـCast والتحديثات من جوّه التطبيق.</string>
+    <string name="onboarding_permission_group_included">مضمّنة</string>
+    <string name="onboarding_permission_group_included_desc">بتتاح لما غيرة يتثبّت، أو أندرويد بيطلبها وقت الحاجة بس.</string>
+    <string name="onboarding_permission_group_summary">%1$d من %2$d مسموح</string>
+    <string name="onboarding_permission_optional">مش مسموح · اختياري</string>
+    <string name="onboarding_saving">بنكمّل الإعداد…</string>
+    <string name="onboarding_sign_in">تسجيل الدخول</string>
+    <string name="onboarding_step">خطوة %1$d من %2$d</string>
+    <string name="onboarding_step_short">%1$d/%2$d</string>
+    <string name="onboarding_support_optional">التبرعات بتدعم التطوير. الانضمام للمجتمع والتبرع اختياريين.</string>
 </resources>
