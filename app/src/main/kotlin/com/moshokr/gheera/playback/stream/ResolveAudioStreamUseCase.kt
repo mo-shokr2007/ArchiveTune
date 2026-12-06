@@ -30,9 +30,9 @@ import kotlinx.coroutines.sync.withLock
 import com.moshokr.gheera.constants.DataSyncIdKey
 import moe.rukamori.archivetune.innertube.PlaybackAuthState
 import moe.rukamori.archivetune.innertube.YouTube
-import com.moshokr.gheera.morideobfuscator.youtubei.YoutubeiException
-import com.moshokr.gheera.morideobfuscator.youtubei.YoutubeiFailureKind
-import com.moshokr.gheera.morideobfuscator.youtubei.YoutubeiNetworkConfiguration
+import moe.rukamori.archivetune.morideobfuscator.youtubei.YoutubeiException
+import moe.rukamori.archivetune.morideobfuscator.youtubei.YoutubeiFailureKind
+import moe.rukamori.archivetune.morideobfuscator.youtubei.YoutubeiNetworkConfiguration
 import com.moshokr.gheera.utils.YTPlayerUtils
 import com.moshokr.gheera.utils.dataStore
 import com.moshokr.gheera.utils.potoken.BotGuardTokenGenerator

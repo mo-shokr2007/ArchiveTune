@@ -10,7 +10,7 @@ package com.moshokr.gheera.playback.stream
 import android.content.Context
 import android.net.ConnectivityManager
 import moe.rukamori.archivetune.innertube.YouTube
-import com.moshokr.gheera.morideobfuscator.youtubei.YoutubeiNetworkConfiguration
+import moe.rukamori.archivetune.morideobfuscator.youtubei.YoutubeiNetworkConfiguration
 import okhttp3.Call
 import okhttp3.ConnectionPool
 import okhttp3.Credentials

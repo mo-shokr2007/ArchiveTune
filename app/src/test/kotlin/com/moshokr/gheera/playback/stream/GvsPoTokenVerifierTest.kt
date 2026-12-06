@@ -8,8 +8,8 @@
 package com.moshokr.gheera.playback.stream
 
 import kotlinx.coroutines.runBlocking
-import com.moshokr.gheera.morideobfuscator.youtubei.YoutubeiException
-import com.moshokr.gheera.morideobfuscator.youtubei.YoutubeiFailureKind
+import moe.rukamori.archivetune.morideobfuscator.youtubei.YoutubeiException
+import moe.rukamori.archivetune.morideobfuscator.youtubei.YoutubeiFailureKind
 import okhttp3.HttpUrl
 import okhttp3.HttpUrl.Companion.toHttpUrl
 import org.junit.Assert.assertEquals

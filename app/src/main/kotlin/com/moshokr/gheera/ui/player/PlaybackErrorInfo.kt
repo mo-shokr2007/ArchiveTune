@@ -9,8 +9,8 @@ package com.moshokr.gheera.ui.player
 
 import androidx.media3.common.PlaybackException
 import androidx.media3.datasource.HttpDataSource
-import com.moshokr.gheera.morideobfuscator.youtubei.YoutubeiException
-import com.moshokr.gheera.morideobfuscator.youtubei.YoutubeiFailureKind
+import moe.rukamori.archivetune.morideobfuscator.youtubei.YoutubeiException
+import moe.rukamori.archivetune.morideobfuscator.youtubei.YoutubeiFailureKind
 import com.moshokr.gheera.utils.YTPlayerUtils
 import com.moshokr.gheera.utils.potoken.BrokenWebViewException
 import com.moshokr.gheera.utils.potoken.PoTokenException

@@ -260,8 +260,8 @@ import com.moshokr.gheera.modules.resolvesAudio
 import com.moshokr.gheera.models.PersistPlayerState
 import com.moshokr.gheera.models.PersistQueue
 import com.moshokr.gheera.models.toMediaMetadata
-import com.moshokr.gheera.morideobfuscator.youtubei.YoutubeiException
-import com.moshokr.gheera.morideobfuscator.youtubei.YoutubeiFailureKind
+import moe.rukamori.archivetune.morideobfuscator.youtubei.YoutubeiException
+import moe.rukamori.archivetune.morideobfuscator.youtubei.YoutubeiFailureKind
 import com.moshokr.gheera.playback.bitperfect.BitPerfectAudioSink
 import com.moshokr.gheera.playback.notification.MediaNotificationAction
 import com.moshokr.gheera.playback.notification.MediaNotificationConfiguration

@@ -7,8 +7,8 @@
 
 package com.moshokr.gheera.playback.stream
 
-import com.moshokr.gheera.morideobfuscator.youtubei.YoutubeiException
-import com.moshokr.gheera.morideobfuscator.youtubei.YoutubeiFailureKind
+import moe.rukamori.archivetune.morideobfuscator.youtubei.YoutubeiException
+import moe.rukamori.archivetune.morideobfuscator.youtubei.YoutubeiFailureKind
 import okhttp3.HttpUrl
 
 enum class GvsPoTokenBinding {
