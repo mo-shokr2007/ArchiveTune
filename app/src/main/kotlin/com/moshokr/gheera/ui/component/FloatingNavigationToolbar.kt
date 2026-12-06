@@ -12,6 +12,7 @@ package com.moshokr.gheera.ui.component
 import android.os.SystemClock
 import android.view.ViewConfiguration
 import androidx.compose.animation.Crossfade
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.WindowInsets
@@ -19,6 +20,7 @@ import androidx.compose.foundation.layout.WindowInsetsSides
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.matchParentSize
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.only
 import androidx.compose.foundation.layout.padding
@@ -143,6 +145,18 @@ fun FloatingNavigationToolbar(
                             isAcrylic = backgroundStyle == NavigationBarBackgroundStyle.ACRYLIC,
                             pureBlack = pureBlack,
                             modifier = Modifier.fillMaxSize(),
+                        )
+                    }
+                    if (backgroundStyle != NavigationBarBackgroundStyle.THEME) {
+                        // Light scrim under the glass so the labels stay readable over bright album art.
+                        Box(
+                            modifier =
+                                Modifier
+                                    .matchParentSize()
+                                    .background(
+                                        color = Color.Black.copy(alpha = 0.28f),
+                                        shape = navigationShape,
+                                    ),
                         )
                     }
                     Row(
