@@ -1254,14 +1254,14 @@
     <string name="permission_status_allowed">Allowed</string>
     <string name="next">Next</string>
     <string name="allow">Allow</string>
-    <string name="onboarding_welcome_title">Welcome to ArchiveTune</string>
-    <string name="onboarding_welcome_subtitle">Stream music and listen to your local collection.</string>
+    <string name="onboarding_welcome_title">Welcome to Gheera</string>
+    <string name="onboarding_welcome_subtitle">YouTube music and your own library, in one place.</string>
     <string name="onboarding_permissions_title">Choose your access</string>
     <string name="onboarding_permissions_subtitle">Every permission is optional. Choose what to allow now, or continue and decide later.</string>
     <string name="onboarding_login_title">Connect YouTube Music</string>
     <string name="onboarding_login_subtitle">Log in to sync your library and history across devices and get more reliable playback.</string>
     <string name="onboarding_login_optional">Optional. You can log in later from Settings.</string>
-    <string name="onboarding_login_benefits_title">Your account helps ArchiveTune</string>
+    <string name="onboarding_login_benefits_title">Your account helps Gheera</string>
     <string name="onboarding_login_library_title">Sync your library</string>
     <string name="onboarding_login_library_desc">Keep your saved music and playlists available wherever you listen.</string>
     <string name="onboarding_login_history_title">Keep your history</string>
@@ -1270,7 +1270,7 @@
     <string name="onboarding_login_playback_desc">Use your account context for a more dependable playback experience.</string>
     <string name="onboarding_login_skip">Skip for now</string>
     <string name="onboarding_community_title">Make yourself at home</string>
-    <string name="onboarding_community_subtitle">Follow development, meet other listeners, or help shape ArchiveTune.</string>
+    <string name="onboarding_community_subtitle">Follow development, meet other listeners, or help shape Gheera.</string>
     <string name="onboarding_finish">Start listening</string>
     <string name="onboarding_gms_variant">GMS edition</string>
     <string name="onboarding_foss_variant">FOSS edition</string>

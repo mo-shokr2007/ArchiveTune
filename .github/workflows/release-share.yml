@@ -38,14 +38,23 @@ jobs:
         run: |
           chmod +x gradlew
           ./gradlew assembleGmsMobileUniversalRelease --stacktrace
+      - name: Build signed release APK (arm64)
+        env:
+          STORE_PASSWORD: ${{ secrets.GHEERA_STORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.GHEERA_KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.GHEERA_KEY_PASSWORD }}
+        run: ./gradlew assembleGmsMobileArm64Release --stacktrace
       - name: Show artifact facts
         run: |
-          ls -la app/build/outputs/apk/gmsMobileUniversal/release/
-          sha256sum app/build/outputs/apk/gmsMobileUniversal/release/*.apk
+          ls -la app/build/outputs/apk/gmsMobileUniversal/release/ app/build/outputs/apk/gmsMobileArm64/release/
+          sha256sum app/build/outputs/apk/gmsMobileUniversal/release/*.apk app/build/outputs/apk/gmsMobileArm64/release/*.apk
+          du -h app/build/outputs/apk/gmsMobileUniversal/release/*.apk app/build/outputs/apk/gmsMobileArm64/release/*.apk
       - uses: actions/upload-artifact@v4
         with:
           name: gheera-release-apk
-          path: app/build/outputs/apk/gmsMobileUniversal/release/*.apk
+          path: |
+            app/build/outputs/apk/gmsMobileUniversal/release/*.apk
+            app/build/outputs/apk/gmsMobileArm64/release/*.apk
 
   verify:
     needs: build
@@ -75,18 +84,28 @@ jobs:
           emulator-options: -no-window -gpu swiftshader_indirect -no-boot-anim -camera-back none
           script: |
             set -x
-            pwd
-            ls -la
-            ls -la apk || true
+            adb root || true
+            sleep 3
+            adb shell setprop persist.sys.locale ar-EG
+            adb shell setprop persist.sys.language ar
+            adb shell setprop persist.sys.country EG
+            adb reboot
+            sleep 10
+            adb wait-for-device
+            timeout 300 sh -c 'until adb shell service check package 2>/dev/null | grep -q "found"; do sleep 5; done'
+            sleep 10
+            adb shell getprop persist.sys.locale || true
             ls -1 apk/*.apk
-            adb install -r "$(ls -1 apk/*.apk | head -1)"
+            adb install -r "$(ls -1 apk/*universal*.apk | head -1)"
             adb shell pm list packages | grep gheera || true
             adb shell am start -W -n com.moshokr.gheera/.MainActivity || true
             sleep 35
-            adb exec-out screencap -p > shot-01-home.png
+            adb exec-out screencap -p > shot-01-welcome.png
             adb shell uiautomator dump /sdcard/ui.xml || true
-            adb pull /sdcard/ui.xml ui-home.xml || true
+            adb pull /sdcard/ui.xml ui-01-welcome.xml || true
             adb shell dumpsys window | grep -E "mCurrentFocus|mFocusedApp" || true
+            python3 scripts/ci/android_ui.py texts
+            python3 scripts/ci/android_ui.py walk "^(التالي|متابعة|تخطي|ابدأ|تم|حسناً|Next|Continue|Skip|Start|Get started|Done|OK)$"
             adb logcat -d > logcat.txt || true
             grep -iE "FATAL EXCEPTION|AndroidRuntime" logcat.txt | head -40 || echo "no fatal exception"
       - uses: actions/upload-artifact@v4
@@ -95,6 +114,7 @@ jobs:
           name: emulator-screens
           path: |
             shot-*.png
+            walk-*.png
             ui-*.xml
       - uses: actions/upload-artifact@v4
         if: always()

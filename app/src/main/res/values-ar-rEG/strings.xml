@@ -791,12 +791,12 @@
     <string name="permission_status_allowed">مسموح بيه</string>
     <string name="next">التالي</string>
     <string name="allow">سماح</string>
-    <string name="onboarding_welcome_title">أهلاً بيك في ArchiveTune</string>
-    <string name="onboarding_welcome_subtitle">ظبّط التشغيل، المزيكا المحلية، وصلاحيات التحديثات قبل ما تبدأ تسمع.</string>
+    <string name="onboarding_welcome_title">أهلاً بيك في غيرة</string>
+    <string name="onboarding_welcome_subtitle">موسيقى يوتيوب ومكتبتك اللي على تليفونك، في مكان واحد.</string>
     <string name="onboarding_permissions_title">راجِع الصلاحيات</string>
     <string name="onboarding_permissions_subtitle">ادينا الصلاحيات اللي عايزها دلوقتي بس. تقدر تكمل وتفعل الباقي بعدين.</string>
     <string name="onboarding_community_title">خليك متابع معانا</string>
-    <string name="onboarding_community_subtitle">تابع التحديثات، بلغ عن أي مشكلة، أو ادعم ArchiveTune.</string>
+    <string name="onboarding_community_subtitle">تابع التطوير، واتعرّف على ناس بتسمع زيك، أو ساعد في تطوير غيرة.</string>
     <string name="onboarding_finish">ابدأ اسمع</string>
     <string name="onboarding_gms_variant">نسخة خدمات جوجل (GMS)</string>
     <string name="onboarding_foss_variant">نسخة المصدر المفتوح (FOSS)</string>

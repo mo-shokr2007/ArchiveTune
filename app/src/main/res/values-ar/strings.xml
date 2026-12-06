@@ -922,12 +922,12 @@
     <string name="permission_status_allowed">مسموح</string>
     <string name="next">التالي</string>
     <string name="allow">سماح</string>
-    <string name="onboarding_welcome_title">مرحبًا بك في ArchiveTune</string>
-    <string name="onboarding_welcome_subtitle">قم بإعداد التشغيل والموسيقى المحلية وأذونات التحديث قبل البدء في الاستماع.</string>
+    <string name="onboarding_welcome_title">أهلاً بيك في غيرة</string>
+    <string name="onboarding_welcome_subtitle">موسيقى يوتيوب ومكتبتك اللي على تليفونك، في مكان واحد.</string>
     <string name="onboarding_permissions_title">مراجعة الأذونات</string>
     <string name="onboarding_permissions_subtitle">امنح فقط ما تريده الآن. يمكنك المتابعة والسماح بالأذونات لاحقًا.</string>
     <string name="onboarding_community_title">ابقَ على اتصال</string>
-    <string name="onboarding_community_subtitle">تابع التطوير، وأبلغ عن المشاكل، أو ادعم ArchiveTune.</string>
+    <string name="onboarding_community_subtitle">تابع التطوير، واتعرّف على ناس بتسمع زيك، أو ساعد في تطوير غيرة.</string>
     <string name="onboarding_finish">ابدأ الاستماع</string>
     <string name="onboarding_gms_variant">نسخة GMS</string>
     <string name="onboarding_foss_variant">نسخة FOSS</string>
