@@ -106,7 +106,12 @@ jobs:
             adb pull /sdcard/ui.xml ui-01-welcome.xml || true
             adb shell dumpsys window | grep -E "mCurrentFocus|mFocusedApp" || true
             python3 scripts/ci/android_ui.py texts
-            python3 scripts/ci/android_ui.py walk "^(التالي|متابعة|تخطي|ابدأ|تم|حسناً|Next|Continue|Skip|Start|Get started|Done|OK)$"
+            python3 scripts/ci/android_ui.py walk "^(يلا نبدأ|ابدأ الآن|التالي|متابعة|تخطي دلوقتي|تخطي|ليس الآن|سماح|السماح|تم|حسناً|حسنا|موافق|Next|Continue|Skip|Not now|Start|Done|OK|Allow)$"
+            sleep 5
+            adb exec-out screencap -p > shot-02-main.png
+            adb shell uiautomator dump /sdcard/ui2.xml || true
+            adb pull /sdcard/ui2.xml ui-02-main.xml || true
+            python3 scripts/ci/android_ui.py texts
             adb logcat -d > logcat.txt || true
             grep -iE "FATAL EXCEPTION|AndroidRuntime" logcat.txt | head -40 || echo "no fatal exception"
       - uses: actions/upload-artifact@v4
