@@ -75,7 +75,11 @@ jobs:
           emulator-options: -no-window -gpu swiftshader_indirect -no-boot-anim -camera-back none
           script: |
             set -x
-            APK=$(find apk -name "*.apk" | head -1)
+            pwd
+            ls -la
+            ls -la apk || true
+            APK=$(ls -1 apk/*.apk 2>/dev/null | head -1)
+            if [ -z "$APK" ]; then APK=$(find "$GITHUB_WORKSPACE" -name "*.apk" -not -path "*/.git/*" | head -1); fi
             echo "APK: $APK"
             adb install -r "$APK"
             adb shell pm list packages | grep gheera || true
