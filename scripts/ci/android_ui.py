@@ -87,6 +87,9 @@ def main(argv):
             return 1
         tap(node)
         return 0
+    if mode == "tapxy":
+        sh("adb", "shell", "input", "tap", argv[2], argv[3])
+        return 0
     if mode == "type":
         sh("adb", "shell", "input", "text", argv[2].replace(" ", "%s"))
         return 0

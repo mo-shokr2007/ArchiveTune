@@ -108,7 +108,12 @@ jobs:
             adb shell dumpsys window | grep -E "mCurrentFocus|mFocusedApp" || true
             python3 scripts/ci/android_ui.py texts
             # Only in-app navigation controls: tapping "سماح"/Allow opens a system dialog that blocks the walk.
-            python3 scripts/ci/android_ui.py walk "^(يلا نبدأ|ابدأ الاستماع|ابدأ الآن|التالي|متابعة|تخطي دلوقتي|تخطي|ليس الآن|Next|Continue|Skip|Not now|Start)$" 8 "خطوة [0-9٠-٩]+ من [0-9٠-٩]+|^[0-9٠-٩]+/[0-9٠-٩]+$"
+            python3 scripts/ci/android_ui.py walk "^(يلا نبدأ|ابدأ.*|التالي|متابعة|تخطي.*|ليس الآن|Next|Continue|Skip|Not now|Start.*)$" 8 "خطوة [0-9٠-٩]+ من [0-9٠-٩]+|^[0-9٠-٩]+/[0-9٠-٩]+$"
+            # Fallback: if a step is still on screen, tap the sheet's primary button once more.
+            if python3 scripts/ci/android_ui.py texts | grep -q "خطوة"; then
+              adb shell input tap 540 2280 || true
+              sleep 10
+            fi
             sleep 8
             adb exec-out screencap -p > shot-02-main.png
             adb shell uiautomator dump /sdcard/ui2.xml || true
