@@ -96,9 +96,7 @@ jobs:
             sleep 10
             adb shell getprop persist.sys.locale || true
             find apk -name '*.apk' -print
-            apkfile=$(find apk -name '*universal*.apk' | head -1)
-            echo "installing $apkfile"
-            adb install -r "$apkfile"
+            adb install -r "$(find apk -name '*universal*.apk' | head -1)"
             adb shell pm list packages | grep gheera || true
             adb shell settings put global hide_error_dialogs 1 || true
             adb shell am start -W -n com.moshokr.gheera/.MainActivity || true
