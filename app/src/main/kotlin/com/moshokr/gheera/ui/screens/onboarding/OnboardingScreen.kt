@@ -734,7 +734,9 @@ private fun OnboardingPageContent(
 ) {
     val pageModel = uiState.pages.first { it.id == page }
     val interactive = !uiState.isBusy && uiState.pages[uiState.currentPage].id == page
-    Box(Modifier.fillMaxSize(), contentAlignment = Alignment.TopCenter) {
+    // The welcome page carries only a title and a subtitle; centre it so the sheet does not read as empty.
+    val contentAlignment = if (page == OnboardingPageId.WELCOME) Alignment.Center else Alignment.TopCenter
+    Box(Modifier.fillMaxSize(), contentAlignment = contentAlignment) {
         Column(
             modifier =
                 Modifier
@@ -1137,7 +1139,7 @@ private fun LoginContent(benefits: List<OnboardingLoginBenefitUiModel>) {
         Text(
             text = stringResource(R.string.onboarding_login_benefits_title),
             style = MaterialTheme.typography.titleSmall,
-            color = MaterialTheme.colorScheme.tertiary,
+            color = GheeraAccentViolet,
             modifier = Modifier.semantics { heading() },
         )
         benefits.forEach { benefit ->
@@ -1148,8 +1150,8 @@ private fun LoginContent(benefits: List<OnboardingLoginBenefitUiModel>) {
             ) {
                 OnboardingGlyph(
                     iconResId = benefit.iconResId,
-                    containerColor = MaterialTheme.colorScheme.tertiaryContainer,
-                    contentColor = MaterialTheme.colorScheme.onTertiaryContainer,
+                    containerColor = GheeraAccentViolet.copy(alpha = 0.18f),
+                    contentColor = GheeraAccentViolet,
                 )
                 Column(
                     modifier = Modifier.weight(1f),

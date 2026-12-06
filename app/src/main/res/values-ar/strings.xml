@@ -1098,4 +1098,19 @@
     <string name="onboarding_step">خطوة %1$d من %2$d</string>
     <string name="onboarding_step_short">%1$d/%2$d</string>
     <string name="onboarding_support_optional">التبرعات بتدعم التطوير. الانضمام للمجتمع والتبرع اختياريين.</string>
+
+    <!-- Gheera onboarding, Arabic: login slide + remaining gaps -->
+    <string name="onboarding_login_title">اربط يوتيوب ميوزيك</string>
+    <string name="onboarding_login_subtitle">سجّل الدخول علشان تزامن مكتبتك وسجلك بين الأجهزة، ويبقى التشغيل أثبت.</string>
+    <string name="onboarding_login_library_title">زامن مكتبتك</string>
+    <string name="onboarding_login_library_desc">خلي موسيقاك وقوائم التشغيل المحفوظة معاك في أي مكان بتسمع فيه.</string>
+    <string name="onboarding_login_history_title">احتفظ بسجلك</string>
+    <string name="onboarding_login_history_desc">كمّل من حيث وقفت على أي جهاز، وسجلك متزامن.</string>
+    <string name="onboarding_login_playback_title">تشغيل أحسن</string>
+    <string name="onboarding_login_playback_desc">استخدم بيانات حسابك علشان تجربة تشغيل أكثر ثباتًا.</string>
+    <string name="onboarding_community_discord_desc">اتكلم عن غيرة، ابعت رأيك، وجرّب نسخ الوصول المبكر.</string>
+    <string name="onboarding_support_development">ادعم التطوير</string>
+    <string name="onboarding_error_save">تعذر حفظ الإعداد. جرّب تاني علشان تبدأ تسمع.</string>
+    <string name="onboarding_error_open_link">تعذر فتح الرابط. تأكد إن فيه متصفح أو تطبيق مناسب.</string>
+    <string name="onboarding_error_open_permission">تعذر فتح طلب الإذن أو إعدادات أندرويد.</string>
 </resources>

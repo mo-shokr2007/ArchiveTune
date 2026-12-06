@@ -55,10 +55,18 @@ def shot(name):
         handle.write(sh("adb", "exec-out", "screencap", "-p", binary=True))
 
 
+# Arabic diacritics and tatweel: the app ships "تخطّي" while a test pattern may write "تخطي".
+_ARABIC_MARKS = re.compile("[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]")
+
+
+def norm(value):
+    return _ARABIC_MARKS.sub("", value or "")
+
+
 def find(root, pattern):
-    regex = re.compile(pattern, re.I)
+    regex = re.compile(norm(pattern), re.I)
     for node, text, desc in labels(root):
-        if regex.search(text) or regex.search(desc):
+        if regex.search(norm(text)) or regex.search(norm(desc)):
             return node
     return None
 
@@ -88,7 +96,8 @@ def main(argv):
             r"^(التالي|متابعة|إلغاء|تخطي|ابدأ|تم|حفظ|إنشاء|أضف|إضافة|موافق|حسناً|حسنا|"
             r"Next|Continue|Skip|Start|Done|Save|Create|Add|OK|Got it)$"
         )
-        for step in range(1, 21):
+        limit = int(argv[3]) if len(argv) > 3 else 20
+        for step in range(1, limit + 1):
             root = dump()
             shot(f"walk-{step:02d}")
             node = find(root, pattern)
