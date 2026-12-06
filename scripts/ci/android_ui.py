@@ -97,9 +97,14 @@ def main(argv):
             r"Next|Continue|Skip|Start|Done|Save|Create|Add|OK|Got it)$"
         )
         limit = int(argv[3]) if len(argv) > 3 else 20
+        # Onboarding pages carry a step counter; once it is gone the app has left onboarding.
+        stop = argv[4] if len(argv) > 4 else None
         for step in range(1, limit + 1):
             root = dump()
             shot(f"walk-{step:02d}")
+            if stop and find(root, stop) is None:
+                print(f"onboarding finished before step {step}")
+                return 0
             node = find(root, pattern)
             if node is None:
                 print(f"walk stopped at step {step}: no next control")
@@ -107,7 +112,7 @@ def main(argv):
                     print(f"  {text!r} {desc!r}")
                 return 0
             tap(node)
-            time.sleep(2.0)
+            time.sleep(4.0)
         return 0
     print(f"unknown mode {mode}", file=sys.stderr)
     return 2

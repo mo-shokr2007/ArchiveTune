@@ -106,7 +106,7 @@ jobs:
             adb pull /sdcard/ui.xml ui-01-welcome.xml || true
             adb shell dumpsys window | grep -E "mCurrentFocus|mFocusedApp" || true
             python3 scripts/ci/android_ui.py texts
-            python3 scripts/ci/android_ui.py walk "^(يلا نبدأ|ابدأ الاستماع|ابدأ الآن|التالي|متابعة|تخطي دلوقتي|تخطي|ليس الآن|سماح|السماح|تم|حسناً|حسنا|موافق|Next|Continue|Skip|Not now|Start|Done|OK|Allow)$" 4
+            python3 scripts/ci/android_ui.py walk "^(يلا نبدأ|ابدأ الاستماع|ابدأ الآن|التالي|متابعة|تخطي دلوقتي|تخطي|ليس الآن|سماح|السماح|تم|حسناً|حسنا|موافق|Next|Continue|Skip|Not now|Start|Done|OK|Allow)$" 8 "خطوة [0-9٠-٩]+ من [0-9٠-٩]+|^[0-9٠-٩]+/[0-9٠-٩]+$"
             sleep 8
             adb exec-out screencap -p > shot-02-main.png
             adb shell uiautomator dump /sdcard/ui2.xml || true

@@ -734,9 +734,7 @@ private fun OnboardingPageContent(
 ) {
     val pageModel = uiState.pages.first { it.id == page }
     val interactive = !uiState.isBusy && uiState.pages[uiState.currentPage].id == page
-    // The welcome page carries only a title and a subtitle; centre it so the sheet does not read as empty.
-    val contentAlignment = if (page == OnboardingPageId.WELCOME) Alignment.Center else Alignment.TopCenter
-    Box(Modifier.fillMaxSize(), contentAlignment = contentAlignment) {
+    Box(Modifier.fillMaxSize(), contentAlignment = Alignment.TopCenter) {
         Column(
             modifier =
                 Modifier
